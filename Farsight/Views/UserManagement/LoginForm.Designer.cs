@@ -1,24 +1,23 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class LoginForm
     {
         private System.ComponentModel.IContainer components = null;
 
-        private System.Windows.Forms.Panel _topBanner;
-        private System.Windows.Forms.Label _lblBrand;
-        private System.Windows.Forms.Label _lblSubtitle;
-        private System.Windows.Forms.Panel _mainPanel;
-        private System.Windows.Forms.Label _lblEmail;
+        private System.Windows.Forms.Panel pnlLeft;
+        private System.Windows.Forms.Panel pnlRight;
+        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.Label lblSubtitle;
+        private System.Windows.Forms.Label lblEmail;
+        private System.Windows.Forms.Panel pnlEmailBox;
         private System.Windows.Forms.TextBox _txtEmail;
-        private System.Windows.Forms.Label _lblPassword;
+        private System.Windows.Forms.Label lblPassword;
+        private System.Windows.Forms.Panel pnlPasswordBox;
         private System.Windows.Forms.TextBox _txtPassword;
+        private System.Windows.Forms.Button btnTogglePassword;
+        private System.Windows.Forms.CheckBox chkRememberMe;
         private System.Windows.Forms.Button _btnLogin;
-        private System.Windows.Forms.Label _lblStatus;
-        private System.Windows.Forms.Label _lblDemoHeader;
-        private System.Windows.Forms.Button _btnDemoSuperAdmin;
-        private System.Windows.Forms.Button _btnDemoAdmin;
-        private System.Windows.Forms.Button _btnDemoManager;
-        private System.Windows.Forms.Button _btnDemoStaff;
+        private System.Windows.Forms.Label lblError;
 
         protected override void Dispose(bool disposing)
         {
@@ -31,210 +30,225 @@ namespace Farsight
 
         private void InitializeComponent()
         {
-            this._topBanner = new System.Windows.Forms.Panel();
-            this._lblSubtitle = new System.Windows.Forms.Label();
-            this._lblBrand = new System.Windows.Forms.Label();
-            this._mainPanel = new System.Windows.Forms.Panel();
-            this._btnDemoStaff = new System.Windows.Forms.Button();
-            this._btnDemoManager = new System.Windows.Forms.Button();
-            this._btnDemoAdmin = new System.Windows.Forms.Button();
-            this._btnDemoSuperAdmin = new System.Windows.Forms.Button();
-            this._lblDemoHeader = new System.Windows.Forms.Label();
-            this._lblStatus = new System.Windows.Forms.Label();
+            this.pnlLeft = new System.Windows.Forms.Panel();
+            this.lblError = new System.Windows.Forms.Label();
             this._btnLogin = new System.Windows.Forms.Button();
+            this.chkRememberMe = new System.Windows.Forms.CheckBox();
+            this.pnlPasswordBox = new System.Windows.Forms.Panel();
             this._txtPassword = new System.Windows.Forms.TextBox();
-            this._lblPassword = new System.Windows.Forms.Label();
+            this.btnTogglePassword = new System.Windows.Forms.Button();
+            this.lblPassword = new System.Windows.Forms.Label();
+            this.pnlEmailBox = new System.Windows.Forms.Panel();
             this._txtEmail = new System.Windows.Forms.TextBox();
-            this._lblEmail = new System.Windows.Forms.Label();
-            this._topBanner.SuspendLayout();
-            this._mainPanel.SuspendLayout();
+            this.lblEmail = new System.Windows.Forms.Label();
+            this.lblSubtitle = new System.Windows.Forms.Label();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.pnlRight = new System.Windows.Forms.Panel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pnlLeft.SuspendLayout();
+            this.pnlPasswordBox.SuspendLayout();
+            this.pnlEmailBox.SuspendLayout();
+            this.pnlRight.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
-
-            // _topBanner
-            this._topBanner.BackColor = System.Drawing.Color.FromArgb(15, 23, 42);
-            this._topBanner.Controls.Add(this._lblSubtitle);
-            this._topBanner.Controls.Add(this._lblBrand);
-            this._topBanner.Dock = System.Windows.Forms.DockStyle.Top;
-            this._topBanner.Location = new System.Drawing.Point(0, 0);
-            this._topBanner.Name = "_topBanner";
-            this._topBanner.Padding = new System.Windows.Forms.Padding(34, 16, 34, 14);
-            this._topBanner.Size = new System.Drawing.Size(444, 84);
-            this._topBanner.TabIndex = 0;
-
-            // _lblBrand
-            this._lblBrand.AutoSize = true;
-            this._lblBrand.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
-            this._lblBrand.ForeColor = System.Drawing.Color.White;
-            this._lblBrand.Location = new System.Drawing.Point(34, 15);
-            this._lblBrand.Name = "_lblBrand";
-            this._lblBrand.Size = new System.Drawing.Size(197, 32);
-            this._lblBrand.TabIndex = 0;
-            this._lblBrand.Text = "FARSIGHT CRM";
-
-            // _lblSubtitle
-            this._lblSubtitle.AutoSize = true;
-            this._lblSubtitle.Font = new System.Drawing.Font("Segoe UI", 8.75F);
-            this._lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(148, 163, 184);
-            this._lblSubtitle.Location = new System.Drawing.Point(36, 51);
-            this._lblSubtitle.Name = "_lblSubtitle";
-            this._lblSubtitle.Size = new System.Drawing.Size(222, 15);
-            this._lblSubtitle.TabIndex = 1;
-            this._lblSubtitle.Text = "Fast Food Franchise Management System";
-
-            // _mainPanel
-            this._mainPanel.BackColor = System.Drawing.Color.White;
-            this._mainPanel.Controls.Add(this._btnDemoStaff);
-            this._mainPanel.Controls.Add(this._btnDemoManager);
-            this._mainPanel.Controls.Add(this._btnDemoAdmin);
-            this._mainPanel.Controls.Add(this._btnDemoSuperAdmin);
-            this._mainPanel.Controls.Add(this._lblDemoHeader);
-            this._mainPanel.Controls.Add(this._lblStatus);
-            this._mainPanel.Controls.Add(this._btnLogin);
-            this._mainPanel.Controls.Add(this._txtPassword);
-            this._mainPanel.Controls.Add(this._lblPassword);
-            this._mainPanel.Controls.Add(this._txtEmail);
-            this._mainPanel.Controls.Add(this._lblEmail);
-            this._mainPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this._mainPanel.Location = new System.Drawing.Point(0, 84);
-            this._mainPanel.Name = "_mainPanel";
-            this._mainPanel.Padding = new System.Windows.Forms.Padding(34, 22, 34, 22);
-            this._mainPanel.Size = new System.Drawing.Size(444, 457);
-            this._mainPanel.TabIndex = 1;
-
-            // _lblEmail
-            this._lblEmail.AutoSize = true;
-            this._lblEmail.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblEmail.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
-            this._lblEmail.Location = new System.Drawing.Point(34, 22);
-            this._lblEmail.Name = "_lblEmail";
-            this._lblEmail.Size = new System.Drawing.Size(83, 15);
-            this._lblEmail.TabIndex = 0;
-            this._lblEmail.Text = "Email Address";
-
-            // _txtEmail
-            this._txtEmail.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this._txtEmail.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this._txtEmail.Location = new System.Drawing.Point(34, 44);
-            this._txtEmail.Name = "_txtEmail";
-            this._txtEmail.Size = new System.Drawing.Size(376, 25);
-            this._txtEmail.TabIndex = 1;
-            this._txtEmail.Text = "admin@farsight.com";
-
-            // _lblPassword
-            this._lblPassword.AutoSize = true;
-            this._lblPassword.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblPassword.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
-            this._lblPassword.Location = new System.Drawing.Point(34, 86);
-            this._lblPassword.Name = "_lblPassword";
-            this._lblPassword.Size = new System.Drawing.Size(60, 15);
-            this._lblPassword.TabIndex = 2;
-            this._lblPassword.Text = "Password";
-
-            // _txtPassword
-            this._txtPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this._txtPassword.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this._txtPassword.Location = new System.Drawing.Point(34, 108);
-            this._txtPassword.Name = "_txtPassword";
-            this._txtPassword.PasswordChar = '●';
-            this._txtPassword.Size = new System.Drawing.Size(376, 25);
-            this._txtPassword.TabIndex = 3;
-            this._txtPassword.Text = "Password123!";
-
+            // 
+            // pnlLeft
+            // 
+            this.pnlLeft.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(249)))), ((int)(((byte)(246)))));
+            this.pnlLeft.Controls.Add(this.lblError);
+            this.pnlLeft.Controls.Add(this._btnLogin);
+            this.pnlLeft.Controls.Add(this.chkRememberMe);
+            this.pnlLeft.Controls.Add(this.pnlPasswordBox);
+            this.pnlLeft.Controls.Add(this.lblPassword);
+            this.pnlLeft.Controls.Add(this.pnlEmailBox);
+            this.pnlLeft.Controls.Add(this.lblEmail);
+            this.pnlLeft.Controls.Add(this.lblSubtitle);
+            this.pnlLeft.Controls.Add(this.lblTitle);
+            this.pnlLeft.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnlLeft.Location = new System.Drawing.Point(0, 0);
+            this.pnlLeft.Name = "pnlLeft";
+            this.pnlLeft.Size = new System.Drawing.Size(380, 560);
+            this.pnlLeft.TabIndex = 0;
+            // 
+            // lblError
+            // 
+            this.lblError.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
+            this.lblError.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(185)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.lblError.Location = new System.Drawing.Point(40, 444);
+            this.lblError.Name = "lblError";
+            this.lblError.Size = new System.Drawing.Size(300, 48);
+            this.lblError.TabIndex = 8;
+            // 
             // _btnLogin
-            this._btnLogin.BackColor = System.Drawing.Color.FromArgb(194, 65, 12);
+            // 
+            this._btnLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(194)))), ((int)(((byte)(65)))), ((int)(((byte)(12)))));
             this._btnLogin.Cursor = System.Windows.Forms.Cursors.Hand;
             this._btnLogin.FlatAppearance.BorderSize = 0;
+            this._btnLogin.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(154)))), ((int)(((byte)(52)))), ((int)(((byte)(18)))));
+            this._btnLogin.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(217)))), ((int)(((byte)(72)))), ((int)(((byte)(15)))));
             this._btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this._btnLogin.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this._btnLogin.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this._btnLogin.ForeColor = System.Drawing.Color.White;
-            this._btnLogin.Location = new System.Drawing.Point(34, 154);
+            this._btnLogin.Location = new System.Drawing.Point(40, 390);
             this._btnLogin.Name = "_btnLogin";
-            this._btnLogin.Size = new System.Drawing.Size(376, 42);
-            this._btnLogin.TabIndex = 4;
-            this._btnLogin.Text = "Sign In";
+            this._btnLogin.Size = new System.Drawing.Size(300, 44);
+            this._btnLogin.TabIndex = 7;
+            this._btnLogin.Text = "Sign in";
             this._btnLogin.UseVisualStyleBackColor = false;
-
-            // _lblStatus
-            this._lblStatus.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblStatus.ForeColor = System.Drawing.Color.FromArgb(185, 28, 28);
-            this._lblStatus.Location = new System.Drawing.Point(34, 204);
-            this._lblStatus.Name = "_lblStatus";
-            this._lblStatus.Size = new System.Drawing.Size(376, 26);
-            this._lblStatus.TabIndex = 5;
-            this._lblStatus.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-
-            // _lblDemoHeader
-            this._lblDemoHeader.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblDemoHeader.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
-            this._lblDemoHeader.Location = new System.Drawing.Point(34, 240);
-            this._lblDemoHeader.Name = "_lblDemoHeader";
-            this._lblDemoHeader.Size = new System.Drawing.Size(376, 20);
-            this._lblDemoHeader.TabIndex = 6;
-            this._lblDemoHeader.Text = "QUICK ACTOR SWITCH (1-CLICK DEMO)";
-            this._lblDemoHeader.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-
-            // _btnDemoSuperAdmin
-            this._btnDemoSuperAdmin.BackColor = System.Drawing.Color.White;
-            this._btnDemoSuperAdmin.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnDemoSuperAdmin.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
-            this._btnDemoSuperAdmin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this._btnDemoSuperAdmin.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this._btnDemoSuperAdmin.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
-            this._btnDemoSuperAdmin.Location = new System.Drawing.Point(34, 268);
-            this._btnDemoSuperAdmin.Name = "_btnDemoSuperAdmin";
-            this._btnDemoSuperAdmin.Size = new System.Drawing.Size(376, 34);
-            this._btnDemoSuperAdmin.TabIndex = 7;
-            this._btnDemoSuperAdmin.Text = "SuperAdmin (Platform Owner)";
-            this._btnDemoSuperAdmin.UseVisualStyleBackColor = false;
-
-            // _btnDemoAdmin
-            this._btnDemoAdmin.BackColor = System.Drawing.Color.White;
-            this._btnDemoAdmin.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnDemoAdmin.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
-            this._btnDemoAdmin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this._btnDemoAdmin.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this._btnDemoAdmin.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
-            this._btnDemoAdmin.Location = new System.Drawing.Point(34, 308);
-            this._btnDemoAdmin.Name = "_btnDemoAdmin";
-            this._btnDemoAdmin.Size = new System.Drawing.Size(376, 34);
-            this._btnDemoAdmin.TabIndex = 8;
-            this._btnDemoAdmin.Text = "Admin (Tenant Franchise Owner)";
-            this._btnDemoAdmin.UseVisualStyleBackColor = false;
-
-            // _btnDemoManager
-            this._btnDemoManager.BackColor = System.Drawing.Color.White;
-            this._btnDemoManager.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnDemoManager.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
-            this._btnDemoManager.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this._btnDemoManager.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this._btnDemoManager.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
-            this._btnDemoManager.Location = new System.Drawing.Point(34, 348);
-            this._btnDemoManager.Name = "_btnDemoManager";
-            this._btnDemoManager.Size = new System.Drawing.Size(376, 34);
-            this._btnDemoManager.TabIndex = 9;
-            this._btnDemoManager.Text = "Manager (Branch Supervisor)";
-            this._btnDemoManager.UseVisualStyleBackColor = false;
-
-            // _btnDemoStaff
-            this._btnDemoStaff.BackColor = System.Drawing.Color.White;
-            this._btnDemoStaff.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnDemoStaff.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
-            this._btnDemoStaff.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this._btnDemoStaff.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this._btnDemoStaff.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
-            this._btnDemoStaff.Location = new System.Drawing.Point(34, 388);
-            this._btnDemoStaff.Name = "_btnDemoStaff";
-            this._btnDemoStaff.Size = new System.Drawing.Size(376, 34);
-            this._btnDemoStaff.TabIndex = 10;
-            this._btnDemoStaff.Text = "Staff (Counter / Cashier)";
-            this._btnDemoStaff.UseVisualStyleBackColor = false;
-
+            // 
+            // chkRememberMe
+            // 
+            this.chkRememberMe.AutoSize = true;
+            this.chkRememberMe.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.chkRememberMe.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.chkRememberMe.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
+            this.chkRememberMe.Location = new System.Drawing.Point(40, 356);
+            this.chkRememberMe.Name = "chkRememberMe";
+            this.chkRememberMe.Size = new System.Drawing.Size(129, 24);
+            this.chkRememberMe.TabIndex = 6;
+            this.chkRememberMe.Text = "Remember me";
+            this.chkRememberMe.UseVisualStyleBackColor = true;
+            // 
+            // pnlPasswordBox
+            // 
+            this.pnlPasswordBox.BackColor = System.Drawing.Color.White;
+            this.pnlPasswordBox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlPasswordBox.Controls.Add(this._txtPassword);
+            this.pnlPasswordBox.Controls.Add(this.btnTogglePassword);
+            this.pnlPasswordBox.Location = new System.Drawing.Point(40, 300);
+            this.pnlPasswordBox.Name = "pnlPasswordBox";
+            this.pnlPasswordBox.Padding = new System.Windows.Forms.Padding(12, 10, 6, 8);
+            this.pnlPasswordBox.Size = new System.Drawing.Size(300, 42);
+            this.pnlPasswordBox.TabIndex = 5;
+            // 
+            // _txtPassword
+            // 
+            this._txtPassword.BackColor = System.Drawing.Color.White;
+            this._txtPassword.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this._txtPassword.Dock = System.Windows.Forms.DockStyle.Fill;
+            this._txtPassword.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this._txtPassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
+            this._txtPassword.Location = new System.Drawing.Point(12, 10);
+            this._txtPassword.Name = "_txtPassword";
+            this._txtPassword.Size = new System.Drawing.Size(228, 23);
+            this._txtPassword.TabIndex = 0;
+            this._txtPassword.UseSystemPasswordChar = true;
+            // 
+            // btnTogglePassword
+            // 
+            this.btnTogglePassword.BackColor = System.Drawing.Color.White;
+            this.btnTogglePassword.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnTogglePassword.Dock = System.Windows.Forms.DockStyle.Right;
+            this.btnTogglePassword.FlatAppearance.BorderSize = 0;
+            this.btnTogglePassword.FlatAppearance.MouseDownBackColor = System.Drawing.Color.White;
+            this.btnTogglePassword.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(245)))), ((int)(((byte)(240)))));
+            this.btnTogglePassword.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTogglePassword.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
+            this.btnTogglePassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(194)))), ((int)(((byte)(65)))), ((int)(((byte)(12)))));
+            this.btnTogglePassword.Location = new System.Drawing.Point(240, 10);
+            this.btnTogglePassword.Name = "btnTogglePassword";
+            this.btnTogglePassword.Size = new System.Drawing.Size(52, 22);
+            this.btnTogglePassword.TabIndex = 1;
+            this.btnTogglePassword.TabStop = false;
+            this.btnTogglePassword.Text = "Show";
+            this.btnTogglePassword.UseVisualStyleBackColor = false;
+            // 
+            // lblPassword
+            // 
+            this.lblPassword.AutoSize = true;
+            this.lblPassword.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblPassword.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(37)))), ((int)(((byte)(36)))));
+            this.lblPassword.Location = new System.Drawing.Point(40, 280);
+            this.lblPassword.Name = "lblPassword";
+            this.lblPassword.Size = new System.Drawing.Size(76, 20);
+            this.lblPassword.TabIndex = 4;
+            this.lblPassword.Text = "Password";
+            // 
+            // pnlEmailBox
+            // 
+            this.pnlEmailBox.BackColor = System.Drawing.Color.White;
+            this.pnlEmailBox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlEmailBox.Controls.Add(this._txtEmail);
+            this.pnlEmailBox.Location = new System.Drawing.Point(40, 222);
+            this.pnlEmailBox.Name = "pnlEmailBox";
+            this.pnlEmailBox.Padding = new System.Windows.Forms.Padding(12, 10, 12, 8);
+            this.pnlEmailBox.Size = new System.Drawing.Size(300, 42);
+            this.pnlEmailBox.TabIndex = 3;
+            // 
+            // _txtEmail
+            // 
+            this._txtEmail.BackColor = System.Drawing.Color.White;
+            this._txtEmail.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this._txtEmail.Dock = System.Windows.Forms.DockStyle.Fill;
+            this._txtEmail.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this._txtEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
+            this._txtEmail.Location = new System.Drawing.Point(12, 10);
+            this._txtEmail.Name = "_txtEmail";
+            this._txtEmail.Size = new System.Drawing.Size(274, 23);
+            this._txtEmail.TabIndex = 0;
+            // 
+            // lblEmail
+            // 
+            this.lblEmail.AutoSize = true;
+            this.lblEmail.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(37)))), ((int)(((byte)(36)))));
+            this.lblEmail.Location = new System.Drawing.Point(40, 202);
+            this.lblEmail.Name = "lblEmail";
+            this.lblEmail.Size = new System.Drawing.Size(105, 20);
+            this.lblEmail.TabIndex = 2;
+            this.lblEmail.Text = "Email address";
+            // 
+            // lblSubtitle
+            // 
+            this.lblSubtitle.AutoSize = true;
+            this.lblSubtitle.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(113)))), ((int)(((byte)(108)))));
+            this.lblSubtitle.Location = new System.Drawing.Point(39, 158);
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.Size = new System.Drawing.Size(170, 21);
+            this.lblSubtitle.TabIndex = 1;
+            this.lblSubtitle.Text = "Sign in to your account";
+            // 
+            // lblTitle
+            // 
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 21F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
+            this.lblTitle.Location = new System.Drawing.Point(36, 118);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(260, 47);
+            this.lblTitle.TabIndex = 0;
+            this.lblTitle.Text = "Welcome back";
+            // 
+            // pnlRight
+            // 
+            this.pnlRight.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(74)))), ((int)(((byte)(4)))), ((int)(((byte)(4)))));
+            this.pnlRight.Controls.Add(this.pictureBox1);
+            this.pnlRight.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlRight.Location = new System.Drawing.Point(380, 0);
+            this.pnlRight.Name = "pnlRight";
+            this.pnlRight.Size = new System.Drawing.Size(520, 560);
+            this.pnlRight.TabIndex = 1;
+            this.pnlRight.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlRight_Paint);
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::Farsight.Properties.Resources._1600w_kqa1wBovoPM;
+            this.pictureBox1.Location = new System.Drawing.Point(0, 0);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(520, 560);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 0;
+            this.pictureBox1.TabStop = false;
+            this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
+            // 
             // LoginForm
+            // 
             this.AcceptButton = this._btnLogin;
-            this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(444, 541);
-            this.Controls.Add(this._mainPanel);
-            this.Controls.Add(this._topBanner);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(249)))), ((int)(((byte)(246)))));
+            this.ClientSize = new System.Drawing.Size(900, 560);
+            this.Controls.Add(this.pnlRight);
+            this.Controls.Add(this.pnlLeft);
             this.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
             this.MaximizeBox = false;
@@ -242,11 +256,18 @@ namespace Farsight
             this.Name = "LoginForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Farsight CRM - Sign In";
-            this._topBanner.ResumeLayout(false);
-            this._topBanner.PerformLayout();
-            this._mainPanel.ResumeLayout(false);
-            this._mainPanel.PerformLayout();
+            this.pnlLeft.ResumeLayout(false);
+            this.pnlLeft.PerformLayout();
+            this.pnlPasswordBox.ResumeLayout(false);
+            this.pnlPasswordBox.PerformLayout();
+            this.pnlEmailBox.ResumeLayout(false);
+            this.pnlEmailBox.PerformLayout();
+            this.pnlRight.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
+
         }
+
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

@@ -1,4 +1,4 @@
-namespace Farsight.Views
+﻿namespace Farsight.Views
 {
     partial class TermsAndConditionView
     {
@@ -50,7 +50,7 @@ namespace Farsight.Views
             // 
             this.lblTitle.AutoSize = true;
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
-            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this.lblTitle.Location = new System.Drawing.Point(24, 14);
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(240, 30);
@@ -62,7 +62,7 @@ namespace Farsight.Views
             // 
             this.lblSubtitle.AutoSize = true;
             this.lblSubtitle.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this.lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this.lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(113)))), ((int)(((byte)(108)))));
             this.lblSubtitle.Location = new System.Drawing.Point(26, 46);
             this.lblSubtitle.Name = "lblSubtitle";
             this.lblSubtitle.Size = new System.Drawing.Size(348, 17);
@@ -97,7 +97,7 @@ namespace Farsight.Views
             // 
             // pnlCard
             // 
-            this.pnlCard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.pnlCard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(249)))), ((int)(((byte)(246)))));
             this.pnlCard.Controls.Add(this.txtTerms);
             this.pnlCard.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlCard.Location = new System.Drawing.Point(0, 76);
@@ -112,7 +112,7 @@ namespace Farsight.Views
             this.txtTerms.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtTerms.Dock = System.Windows.Forms.DockStyle.Fill;
             this.txtTerms.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtTerms.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.txtTerms.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this.txtTerms.Location = new System.Drawing.Point(24, 24);
             this.txtTerms.Multiline = true;
             this.txtTerms.Name = "txtTerms";
@@ -122,7 +122,7 @@ namespace Farsight.Views
             // 
             // TermsAndConditionView
             // 
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(249)))), ((int)(((byte)(246)))));
             this.Controls.Add(this.pnlCard);
             this.Controls.Add(this.pnlFooter);
             this.Controls.Add(this.pnlHeader);

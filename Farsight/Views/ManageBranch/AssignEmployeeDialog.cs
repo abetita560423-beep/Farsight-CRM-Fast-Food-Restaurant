@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -26,12 +26,12 @@ namespace Farsight
         public int AssignedCount { get; private set; }
         public string AssignedMessage { get; private set; }
 
-        private static readonly Color ColBlue = Color.FromArgb(37, 99, 235);
-        private static readonly Color ColBorder = Color.FromArgb(203, 213, 225);
-        private static readonly Color ColDivider = Color.FromArgb(226, 232, 240);
-        private static readonly Color ColNavy = Color.FromArgb(15, 23, 42);
-        private static readonly Color ColMuted = Color.FromArgb(100, 116, 139);
-        private static readonly Color ColPlaceholder = Color.FromArgb(148, 163, 184);
+        private static readonly Color ColBlue = Color.FromArgb(122, 26, 26);
+        private static readonly Color ColBorder = Color.FromArgb(214, 203, 190);
+        private static readonly Color ColDivider = Color.FromArgb(234, 223, 211);
+        private static readonly Color ColNavy = Color.FromArgb(74, 4, 4);
+        private static readonly Color ColMuted = Color.FromArgb(120, 113, 108);
+        private static readonly Color ColPlaceholder = Color.FromArgb(200, 170, 155);
         private static readonly Color ColOrange = Color.FromArgb(194, 65, 12);
         private static readonly Color ColOrangeDisabled = Color.FromArgb(253, 186, 116);
         private static readonly Color ColGreen = Color.FromArgb(22, 163, 74);
@@ -161,7 +161,7 @@ namespace Farsight
             {
                 bool active = string.Equals(kv.Key, _activeFilter, StringComparison.OrdinalIgnoreCase);
                 kv.Value.BackColor = active ? ColBlue : Color.White;
-                kv.Value.ForeColor = active ? Color.White : Color.FromArgb(71, 85, 105);
+                kv.Value.ForeColor = active ? Color.White : Color.FromArgb(87, 83, 78);
                 kv.Value.FlatAppearance.BorderColor = active ? ColBlue : ColBorder;
             }
         }
@@ -212,7 +212,7 @@ namespace Farsight
                 Width = width,
                 Height = 56,
                 Margin = new Padding(0, 0, 0, 8),
-                BackColor = isSelected ? Color.FromArgb(239, 246, 255) : Color.White,
+                BackColor = isSelected ? Color.FromArgb(252, 244, 236) : Color.White,
                 Cursor = Cursors.Hand
             };
 
@@ -243,7 +243,7 @@ namespace Farsight
             avatar.Paint += (s, e) =>
             {
                 e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
-                using (var b = new SolidBrush(isManager ? ColBlue : Color.FromArgb(71, 85, 105)))
+                using (var b = new SolidBrush(isManager ? ColBlue : Color.FromArgb(87, 83, 78)))
                 {
                     e.Graphics.FillEllipse(b, 0, 0, 33, 33);
                 }
@@ -271,8 +271,8 @@ namespace Farsight
                 Text = emp.Role,
                 UseMnemonic = false,
                 Font = new Font("Segoe UI", 7.5f, FontStyle.Bold),
-                ForeColor = isManager ? ColBlue : Color.FromArgb(71, 85, 105),
-                BackColor = isManager ? Color.FromArgb(219, 234, 254) : Color.FromArgb(241, 245, 249),
+                ForeColor = isManager ? ColBlue : Color.FromArgb(87, 83, 78),
+                BackColor = isManager ? Color.FromArgb(246, 231, 218) : Color.FromArgb(251, 249, 246),
                 AutoSize = true,
                 Padding = new Padding(6, 2, 6, 2),
                 Location = new Point(width - 82, 10)

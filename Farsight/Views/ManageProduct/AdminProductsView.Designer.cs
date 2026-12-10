@@ -1,4 +1,4 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class AdminProductsView
     {
@@ -58,7 +58,7 @@ namespace Farsight
             // 
             // _rootLayout
             // 
-            this._rootLayout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this._rootLayout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(249)))), ((int)(((byte)(246)))));
             this._rootLayout.ColumnCount = 1;
             this._rootLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this._rootLayout.Controls.Add(this._productsCard, 0, 0);
@@ -133,7 +133,7 @@ namespace Farsight
             this._txtSearch.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this._txtSearch.Dock = System.Windows.Forms.DockStyle.Fill;
             this._txtSearch.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this._txtSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._txtSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._txtSearch.Location = new System.Drawing.Point(10, 7);
             this._txtSearch.Name = "_txtSearch";
             this._txtSearch.Size = new System.Drawing.Size(156, 17);
@@ -152,9 +152,9 @@ namespace Farsight
             // 
             // _btnChipActive
             // 
-            this._btnChipActive.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this._btnChipActive.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(26)))), ((int)(((byte)(26)))));
             this._btnChipActive.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnChipActive.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this._btnChipActive.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(26)))), ((int)(((byte)(26)))));
             this._btnChipActive.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnChipActive.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
             this._btnChipActive.ForeColor = System.Drawing.Color.White;
@@ -171,10 +171,10 @@ namespace Farsight
             // 
             this._btnChipArchived.BackColor = System.Drawing.Color.White;
             this._btnChipArchived.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnChipArchived.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnChipArchived.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnChipArchived.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnChipArchived.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._btnChipArchived.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
+            this._btnChipArchived.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
             this._btnChipArchived.Location = new System.Drawing.Point(306, 6);
             this._btnChipArchived.Margin = new System.Windows.Forms.Padding(0, 2, 6, 0);
             this._btnChipArchived.Name = "_btnChipArchived";
@@ -188,10 +188,10 @@ namespace Farsight
             // 
             this._btnChipAll.BackColor = System.Drawing.Color.White;
             this._btnChipAll.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnChipAll.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnChipAll.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnChipAll.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnChipAll.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._btnChipAll.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
+            this._btnChipAll.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
             this._btnChipAll.Location = new System.Drawing.Point(390, 6);
             this._btnChipAll.Margin = new System.Windows.Forms.Padding(0, 2, 0, 0);
             this._btnChipAll.Name = "_btnChipAll";
@@ -220,10 +220,10 @@ namespace Farsight
             this._btnEditProduct.BackColor = System.Drawing.Color.White;
             this._btnEditProduct.Cursor = System.Windows.Forms.Cursors.Hand;
             this._btnEditProduct.Enabled = false;
-            this._btnEditProduct.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnEditProduct.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnEditProduct.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnEditProduct.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._btnEditProduct.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnEditProduct.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnEditProduct.Location = new System.Drawing.Point(134, 4);
             this._btnEditProduct.Margin = new System.Windows.Forms.Padding(8, 0, 0, 0);
             this._btnEditProduct.Name = "_btnEditProduct";
@@ -267,7 +267,7 @@ namespace Farsight
             this._lblPageSummary.AutoSize = true;
             this._lblPageSummary.Dock = System.Windows.Forms.DockStyle.Left;
             this._lblPageSummary.Font = new System.Drawing.Font("Segoe UI", 8.5F);
-            this._lblPageSummary.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this._lblPageSummary.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(113)))), ((int)(((byte)(108)))));
             this._lblPageSummary.Location = new System.Drawing.Point(0, 8);
             this._lblPageSummary.Name = "_lblPageSummary";
             this._lblPageSummary.Size = new System.Drawing.Size(138, 32);
@@ -295,10 +295,10 @@ namespace Farsight
             this._btnNextPage.BackColor = System.Drawing.Color.White;
             this._btnNextPage.Cursor = System.Windows.Forms.Cursors.Hand;
             this._btnNextPage.Enabled = false;
-            this._btnNextPage.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnNextPage.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnNextPage.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnNextPage.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._btnNextPage.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnNextPage.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnNextPage.Location = new System.Drawing.Point(222, 1);
             this._btnNextPage.Margin = new System.Windows.Forms.Padding(8, 1, 0, 0);
             this._btnNextPage.Name = "_btnNextPage";
@@ -311,7 +311,7 @@ namespace Farsight
             // _lblPageInfo
             // 
             this._lblPageInfo.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._lblPageInfo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._lblPageInfo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._lblPageInfo.Location = new System.Drawing.Point(122, 1);
             this._lblPageInfo.Margin = new System.Windows.Forms.Padding(8, 1, 0, 0);
             this._lblPageInfo.Name = "_lblPageInfo";
@@ -326,10 +326,10 @@ namespace Farsight
             this._btnPrevPage.BackColor = System.Drawing.Color.White;
             this._btnPrevPage.Cursor = System.Windows.Forms.Cursors.Hand;
             this._btnPrevPage.Enabled = false;
-            this._btnPrevPage.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnPrevPage.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnPrevPage.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnPrevPage.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._btnPrevPage.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnPrevPage.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnPrevPage.Location = new System.Drawing.Point(22, 1);
             this._btnPrevPage.Margin = new System.Windows.Forms.Padding(0, 1, 0, 0);
             this._btnPrevPage.Name = "_btnPrevPage";
@@ -359,7 +359,7 @@ namespace Farsight
             this._lblEmptyProducts.BackColor = System.Drawing.Color.White;
             this._lblEmptyProducts.Dock = System.Windows.Forms.DockStyle.Fill;
             this._lblEmptyProducts.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this._lblEmptyProducts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this._lblEmptyProducts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(113)))), ((int)(((byte)(108)))));
             this._lblEmptyProducts.Location = new System.Drawing.Point(18, 62);
             this._lblEmptyProducts.Name = "_lblEmptyProducts";
             this._lblEmptyProducts.Size = new System.Drawing.Size(982, 350);
@@ -398,7 +398,7 @@ namespace Farsight
             // 
             this._lblPromoTitle.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblPromoTitle.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
-            this._lblPromoTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._lblPromoTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._lblPromoTitle.Location = new System.Drawing.Point(18, 12);
             this._lblPromoTitle.Name = "_lblPromoTitle";
             this._lblPromoTitle.Size = new System.Drawing.Size(982, 28);
@@ -411,7 +411,7 @@ namespace Farsight
             this._lblMenuPromosEmpty.BackColor = System.Drawing.Color.White;
             this._lblMenuPromosEmpty.Dock = System.Windows.Forms.DockStyle.Fill;
             this._lblMenuPromosEmpty.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this._lblMenuPromosEmpty.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this._lblMenuPromosEmpty.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(113)))), ((int)(((byte)(108)))));
             this._lblMenuPromosEmpty.Location = new System.Drawing.Point(18, 40);
             this._lblMenuPromosEmpty.Name = "_lblMenuPromosEmpty";
             this._lblMenuPromosEmpty.Size = new System.Drawing.Size(982, 180);
@@ -433,7 +433,7 @@ namespace Farsight
             // 
             // AdminProductsView
             // 
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(249)))), ((int)(((byte)(246)))));
             this.Controls.Add(this._rootLayout);
             this.Font = new System.Drawing.Font("Segoe UI", 9.5F);
             this.Name = "AdminProductsView";

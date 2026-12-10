@@ -152,7 +152,7 @@ namespace Farsight
         {
             if (card == null) return;
             card.Cursor = Cursors.Hand;
-            Color hoverBg = Color.FromArgb(248, 250, 252);
+            Color hoverBg = Color.FromArgb(252, 248, 244);
 
             EventHandler onClick = async (s, e) => await OpenChartDrilldownAsync("KpiSummary", kpiLabel);
             EventHandler onEnter = (s, e) => card.BackColor = hoverBg;
@@ -281,7 +281,7 @@ namespace Farsight
             area.AxisX.LabelStyle.Font = Theme.SmallFont;
             area.AxisX.LabelStyle.ForeColor = Theme.SecondaryText;
             area.AxisX.LineColor = Theme.CardBorder;
-            area.AxisX.MajorGrid.LineColor = Color.FromArgb(241, 245, 249);
+            area.AxisX.MajorGrid.LineColor = Color.FromArgb(251, 249, 246);
             area.AxisX.MajorTickMark.LineColor = Theme.CardBorder;
             area.AxisX.Interval = 1;
 
@@ -444,7 +444,7 @@ namespace Farsight
             // Graph (1): Sales Trend Line Chart
             BindLineChart(_chartSalesTrend, _lblTrendEmpty, data.SalesTrend, data.TrendXAxisTitle ?? "Date");
 
-            // Graph (2): Best Sellers Horizontal Bar Chart (#2563EB)
+            // Graph (2): Best Sellers Horizontal Bar Chart (#7A1A1A)
             BindHorizontalBarChart(_chartBestSellers, _lblBestEmpty, data.BestSellers, Theme.PrimaryBlue);
 
             // Graph (3): Lowest Sellers Horizontal Bar Chart (#C2410C)
@@ -533,7 +533,7 @@ namespace Farsight
                 Theme.PrimaryBlue,
                 Theme.ActionOrange,
                 Theme.PositiveGreen,
-                Theme.SidebarNavy,
+                ColorTranslator.FromHtml("#D97706"),
                 ColorTranslator.FromHtml("#7C3AED"),
                 ColorTranslator.FromHtml("#0891B2")
             };

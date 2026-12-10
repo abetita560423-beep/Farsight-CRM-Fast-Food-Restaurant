@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Threading.Tasks;
@@ -21,11 +21,11 @@ namespace Farsight
         private bool _custSearchPlaceholder = true;
 
         private const string CustomerSearchPlaceholder = "Search customers";
-        private static readonly Color ColBlue = Color.FromArgb(37, 99, 235);
-        private static readonly Color ColNavy = Color.FromArgb(15, 23, 42);
-        private static readonly Color ColDivider = Color.FromArgb(241, 245, 249);
-        private static readonly Color ColSelectedBg = Color.FromArgb(239, 246, 255);
-        private static readonly Color ColPlaceholder = Color.FromArgb(148, 163, 184);
+        private static readonly Color ColBlue = Color.FromArgb(122, 26, 26);
+        private static readonly Color ColNavy = Color.FromArgb(74, 4, 4);
+        private static readonly Color ColDivider = Color.FromArgb(251, 249, 246);
+        private static readonly Color ColSelectedBg = Color.FromArgb(252, 244, 236);
+        private static readonly Color ColPlaceholder = Color.FromArgb(200, 170, 155);
 
         private readonly Dictionary<string, Button> _periodButtons = new Dictionary<string, Button>();
 
@@ -526,8 +526,8 @@ namespace Farsight
             if (item == null) return;
 
             e.PaintBackground(e.CellBounds, true);
-            Color bg = Color.FromArgb(226, 232, 240);
-            Color fg = Color.FromArgb(51, 65, 85);
+            Color bg = Color.FromArgb(234, 223, 211);
+            Color fg = Color.FromArgb(68, 64, 60);
             if (string.Equals(item.Status, "Pending", StringComparison.OrdinalIgnoreCase))
             {
                 bg = Color.FromArgb(254, 243, 199);
@@ -558,7 +558,7 @@ namespace Farsight
 
         private void StyleKpiAccentBars()
         {
-            PaintTopAccent(_kpiCard1, Color.FromArgb(37, 99, 235));   // Blue - Repeat Rate
+            PaintTopAccent(_kpiCard1, Color.FromArgb(122, 26, 26));   // Blue - Repeat Rate
             PaintTopAccent(_kpiCard2, Color.FromArgb(217, 119, 6));   // Amber - At-Risk
             PaintTopAccent(_kpiCard3, Color.FromArgb(22, 163, 74));   // Green - Active Promos
             PaintTopAccent(_kpiCard4, Color.FromArgb(194, 65, 12));   // Orange - Promo Sales

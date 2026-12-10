@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Drawing;
@@ -202,9 +202,9 @@ namespace Farsight
 
             var lastRow = _grid.Rows[_grid.Rows.Count - 1];
             lastRow.DefaultCellStyle.Font = Theme.BodyBoldFont;
-            lastRow.DefaultCellStyle.BackColor = Color.FromArgb(239, 246, 255);
+            lastRow.DefaultCellStyle.BackColor = Color.FromArgb(252, 244, 236);
             lastRow.DefaultCellStyle.ForeColor = Theme.BodyText;
-            lastRow.DefaultCellStyle.SelectionBackColor = Color.FromArgb(219, 234, 254);
+            lastRow.DefaultCellStyle.SelectionBackColor = Color.FromArgb(246, 231, 218);
             lastRow.DefaultCellStyle.SelectionForeColor = Theme.BodyText;
         }
 
@@ -257,7 +257,7 @@ namespace Farsight
             using (var subFont = new Font("Segoe UI", 9.5f, FontStyle.Regular))
             using (var headerFont = new Font("Segoe UI", 9f, FontStyle.Bold))
             using (var cellFont = new Font("Segoe UI", 9f, FontStyle.Regular))
-            using (var linePen = new Pen(Color.FromArgb(203, 213, 225), 1f))
+            using (var linePen = new Pen(Color.FromArgb(214, 203, 190), 1f))
             {
                 g.DrawString(_currentReport.ReportTitle ?? "Farsight Report", titleFont, Brushes.Black, left, y);
                 y += 26;

@@ -1,4 +1,4 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class AdminReportsView
     {
@@ -66,7 +66,7 @@ namespace Farsight
 
             this._lblLoading.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblLoading.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblLoading.ForeColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this._lblLoading.ForeColor = System.Drawing.Color.FromArgb(122, 26, 26);
             this._lblLoading.Height = 22;
             this._lblLoading.Name = "_lblLoading";
             this._lblLoading.Text = "Generating report...";
@@ -122,7 +122,7 @@ namespace Farsight
             this._btnWeek.Size = new System.Drawing.Size(62, 30);
             this._btnWeek.Text = "Week";
 
-            this._btnMonth.BackColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this._btnMonth.BackColor = System.Drawing.Color.FromArgb(122, 26, 26);
             this._btnMonth.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnMonth.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
             this._btnMonth.ForeColor = System.Drawing.Color.White;
@@ -173,7 +173,7 @@ namespace Farsight
 
             this._lblFrom.AutoSize = true;
             this._lblFrom.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblFrom.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this._lblFrom.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
             this._lblFrom.Margin = new System.Windows.Forms.Padding(0, 8, 4, 0);
             this._lblFrom.Name = "_lblFrom";
             this._lblFrom.Text = "From:";
@@ -185,7 +185,7 @@ namespace Farsight
 
             this._lblTo.AutoSize = true;
             this._lblTo.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblTo.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this._lblTo.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
             this._lblTo.Margin = new System.Windows.Forms.Padding(0, 8, 4, 0);
             this._lblTo.Name = "_lblTo";
             this._lblTo.Text = "To:";
@@ -197,7 +197,7 @@ namespace Farsight
 
             this._lblBranch.AutoSize = true;
             this._lblBranch.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblBranch.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this._lblBranch.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
             this._lblBranch.Margin = new System.Windows.Forms.Padding(0, 8, 4, 0);
             this._lblBranch.Name = "_lblBranch";
             this._lblBranch.Text = "Branch:";
@@ -209,11 +209,11 @@ namespace Farsight
 
             this._lblSummary.AutoSize = true;
             this._lblSummary.Font = new System.Drawing.Font("Segoe UI", 8.75F);
-            this._lblSummary.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this._lblSummary.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
             this._lblSummary.Margin = new System.Windows.Forms.Padding(8, 8, 0, 0);
             this._lblSummary.Name = "_lblSummary";
 
-            this._spacer.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this._spacer.BackColor = System.Drawing.Color.FromArgb(251, 249, 246);
             this._spacer.Dock = System.Windows.Forms.DockStyle.Top;
             this._spacer.Height = 12;
             this._spacer.Name = "_spacer";
@@ -231,7 +231,7 @@ namespace Farsight
             this._grid.ReadOnly = true;
             this._grid.RowHeadersVisible = false;
 
-            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.BackColor = System.Drawing.Color.FromArgb(251, 249, 246);
             this.Controls.Add(this._gridCard);
             this.Controls.Add(this._spacer);
             this.Controls.Add(this._filterCard);

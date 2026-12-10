@@ -1,4 +1,4 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class AdminBranchPerfView
     {
@@ -67,13 +67,13 @@ namespace Farsight
 
             this._lblLoading.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblLoading.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblLoading.ForeColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this._lblLoading.ForeColor = System.Drawing.Color.FromArgb(122, 26, 26);
             this._lblLoading.Height = 22;
             this._lblLoading.Name = "_lblLoading";
             this._lblLoading.Text = "Loading branch performance...";
             this._lblLoading.Visible = false;
 
-            this._layout.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this._layout.BackColor = System.Drawing.Color.FromArgb(251, 249, 246);
             this._layout.ColumnCount = 1;
             this._layout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this._layout.Controls.Add(this._kpiRow, 0, 0);
@@ -111,21 +111,21 @@ namespace Farsight
 
             this._lblKpi1Title.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblKpi1Title.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblKpi1Title.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this._lblKpi1Title.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
             this._lblKpi1Title.Height = 22;
             this._lblKpi1Title.Name = "_lblKpi1Title";
             this._lblKpi1Title.Text = "LEADING BRANCH";
 
             this._lblTopBranch.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblTopBranch.Font = new System.Drawing.Font("Segoe UI", 17F, System.Drawing.FontStyle.Bold);
-            this._lblTopBranch.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this._lblTopBranch.ForeColor = System.Drawing.Color.FromArgb(28, 25, 23);
             this._lblTopBranch.Height = 46;
             this._lblTopBranch.Name = "_lblTopBranch";
             this._lblTopBranch.Text = "-";
 
             this._lblTopSub.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblTopSub.Font = new System.Drawing.Font("Segoe UI", 8.75F);
-            this._lblTopSub.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
+            this._lblTopSub.ForeColor = System.Drawing.Color.FromArgb(87, 83, 78);
             this._lblTopSub.Height = 22;
             this._lblTopSub.Name = "_lblTopSub";
 
@@ -139,21 +139,21 @@ namespace Farsight
 
             this._lblKpi2Title.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblKpi2Title.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblKpi2Title.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this._lblKpi2Title.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
             this._lblKpi2Title.Height = 22;
             this._lblKpi2Title.Name = "_lblKpi2Title";
             this._lblKpi2Title.Text = "AVG ORDER VALUE";
 
             this._lblAvgOrder.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblAvgOrder.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
-            this._lblAvgOrder.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this._lblAvgOrder.ForeColor = System.Drawing.Color.FromArgb(28, 25, 23);
             this._lblAvgOrder.Height = 46;
             this._lblAvgOrder.Name = "_lblAvgOrder";
             this._lblAvgOrder.Text = "₱0.00";
 
             this._lblAvgSub.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblAvgSub.Font = new System.Drawing.Font("Segoe UI", 8.75F);
-            this._lblAvgSub.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
+            this._lblAvgSub.ForeColor = System.Drawing.Color.FromArgb(87, 83, 78);
             this._lblAvgSub.Height = 22;
             this._lblAvgSub.Name = "_lblAvgSub";
 
@@ -167,21 +167,21 @@ namespace Farsight
 
             this._lblKpi3Title.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblKpi3Title.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblKpi3Title.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this._lblKpi3Title.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
             this._lblKpi3Title.Height = 22;
             this._lblKpi3Title.Name = "_lblKpi3Title";
             this._lblKpi3Title.Text = "ACTIVE BRANCHES";
 
             this._lblBranchCount.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblBranchCount.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
-            this._lblBranchCount.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this._lblBranchCount.ForeColor = System.Drawing.Color.FromArgb(28, 25, 23);
             this._lblBranchCount.Height = 46;
             this._lblBranchCount.Name = "_lblBranchCount";
             this._lblBranchCount.Text = "0";
 
             this._lblCountSub.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblCountSub.Font = new System.Drawing.Font("Segoe UI", 8.75F);
-            this._lblCountSub.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
+            this._lblCountSub.ForeColor = System.Drawing.Color.FromArgb(87, 83, 78);
             this._lblCountSub.Height = 22;
             this._lblCountSub.Name = "_lblCountSub";
 
@@ -195,7 +195,7 @@ namespace Farsight
 
             this._lblChart.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblChart.Font = new System.Drawing.Font("Segoe UI", 11.5F, System.Drawing.FontStyle.Bold);
-            this._lblChart.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this._lblChart.ForeColor = System.Drawing.Color.FromArgb(28, 25, 23);
             this._lblChart.Height = 28;
             this._lblChart.Name = "_lblChart";
             this._lblChart.Text = "Sales by Branch";
@@ -213,7 +213,7 @@ namespace Farsight
 
             this._lblGrid.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblGrid.Font = new System.Drawing.Font("Segoe UI", 11.5F, System.Drawing.FontStyle.Bold);
-            this._lblGrid.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this._lblGrid.ForeColor = System.Drawing.Color.FromArgb(28, 25, 23);
             this._lblGrid.Height = 32;
             this._lblGrid.Name = "_lblGrid";
             this._lblGrid.Text = "Branch Comparison Table";
@@ -225,7 +225,7 @@ namespace Farsight
             this._grid.ReadOnly = true;
             this._grid.RowHeadersVisible = false;
 
-            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.BackColor = System.Drawing.Color.FromArgb(251, 249, 246);
             this.Controls.Add(this._layout);
             this.Controls.Add(this._lblLoading);
             this.Name = "AdminBranchPerfView";

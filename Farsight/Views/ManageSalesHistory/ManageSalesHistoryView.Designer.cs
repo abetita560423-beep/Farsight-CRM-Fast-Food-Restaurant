@@ -1,4 +1,4 @@
-namespace Farsight.Views
+﻿namespace Farsight.Views
 {
     partial class ManageSalesHistoryView
     {
@@ -45,7 +45,7 @@ namespace Farsight.Views
             // 
             this.lblTitle.AutoSize = true;
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
-            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this.lblTitle.Location = new System.Drawing.Point(20, 18);
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(214, 25);
@@ -59,7 +59,7 @@ namespace Farsight.Views
             this.btnEditSale.BackColor = System.Drawing.Color.White;
             this.btnEditSale.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEditSale.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this.btnEditSale.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this.btnEditSale.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this.btnEditSale.Location = new System.Drawing.Point(676, 14);
             this.btnEditSale.Name = "btnEditSale";
             this.btnEditSale.Size = new System.Drawing.Size(118, 36);
@@ -100,7 +100,7 @@ namespace Farsight.Views
             // 
             // ManageSalesHistoryView
             // 
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(249)))), ((int)(((byte)(246)))));
             this.Controls.Add(this.dgvOrders);
             this.Controls.Add(this.pnlToolbar);
             this.Font = new System.Drawing.Font("Segoe UI", 9.5F);

@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -6,7 +6,7 @@ namespace Farsight
 {
     public partial class ConfirmActionDialog : Form
     {
-        private static readonly Color ColDivider = Color.FromArgb(226, 232, 240);
+        private static readonly Color ColDivider = Color.FromArgb(234, 223, 211);
 
         public ConfirmActionDialog()
         {

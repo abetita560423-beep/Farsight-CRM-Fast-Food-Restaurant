@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Threading.Tasks;
@@ -17,13 +17,13 @@ namespace Farsight
 
         private const string ReasonPlaceholder = "Why is this customer being awarded bonus points?";
 
-        private static readonly Color ColBlue = Color.FromArgb(37, 99, 235);
-        private static readonly Color ColBorder = Color.FromArgb(203, 213, 225);
-        private static readonly Color ColDivider = Color.FromArgb(226, 232, 240);
-        private static readonly Color ColNavy = Color.FromArgb(15, 23, 42);
-        private static readonly Color ColSlate = Color.FromArgb(71, 85, 105);
-        private static readonly Color ColMuted = Color.FromArgb(100, 116, 139);
-        private static readonly Color ColPlaceholder = Color.FromArgb(148, 163, 184);
+        private static readonly Color ColBlue = Color.FromArgb(122, 26, 26);
+        private static readonly Color ColBorder = Color.FromArgb(214, 203, 190);
+        private static readonly Color ColDivider = Color.FromArgb(234, 223, 211);
+        private static readonly Color ColNavy = Color.FromArgb(74, 4, 4);
+        private static readonly Color ColSlate = Color.FromArgb(87, 83, 78);
+        private static readonly Color ColMuted = Color.FromArgb(120, 113, 108);
+        private static readonly Color ColPlaceholder = Color.FromArgb(200, 170, 155);
         private static readonly Color ColGreen = Color.FromArgb(22, 101, 52);
         private static readonly Color ColOrange = Color.FromArgb(194, 65, 12);
         private static readonly Color ColOrangeDisabled = Color.FromArgb(253, 186, 116);
@@ -90,7 +90,7 @@ namespace Farsight
                     AutoSize = true,
                     Height = 24,
                     FlatStyle = FlatStyle.Flat,
-                    BackColor = Color.FromArgb(241, 245, 249),
+                    BackColor = Color.FromArgb(251, 249, 246),
                     ForeColor = ColSlate,
                     Font = new Font("Segoe UI", 7.75F),
                     Cursor = Cursors.Hand,
@@ -135,8 +135,8 @@ namespace Farsight
             }
             else
             {
-                _lblTypeChip.BackColor = Color.FromArgb(219, 234, 254);
-                _lblTypeChip.ForeColor = Color.FromArgb(29, 78, 216);
+                _lblTypeChip.BackColor = Color.FromArgb(246, 231, 218);
+                _lblTypeChip.ForeColor = Color.FromArgb(94, 16, 16);
             }
         }
 

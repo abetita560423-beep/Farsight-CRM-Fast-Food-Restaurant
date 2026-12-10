@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -18,13 +18,13 @@ namespace Farsight
         private List<DrilldownOrderRow> _displayedOrders = new List<DrilldownOrderRow>();
         private bool _showAllOrders = false;
 
-        private static readonly Color ColBlue = Color.FromArgb(37, 99, 235);       // #2563EB
-        private static readonly Color ColLightBlue = Color.FromArgb(191, 219, 254); // #BFDBFE
-        private static readonly Color ColMidBlue = Color.FromArgb(147, 197, 253);   // #93C5FD
-        private static readonly Color ColNavy = Color.FromArgb(15, 23, 42);         // #0F172A
-        private static readonly Color ColBorder = Color.FromArgb(226, 232, 240);    // #E2E8F0
-        private static readonly Color ColMuted = Color.FromArgb(100, 116, 139);     // #64748B
-        private static readonly Color ColDisabledNav = Color.FromArgb(148, 163, 184); // #94A3B8
+        private static readonly Color ColBlue = Color.FromArgb(122, 26, 26);       // #7A1A1A
+        private static readonly Color ColLightBlue = Color.FromArgb(231, 184, 168); // #E7B8A8
+        private static readonly Color ColMidBlue = Color.FromArgb(251, 191, 36);   // #FBBF24
+        private static readonly Color ColNavy = Color.FromArgb(74, 4, 4);         // #4A0404
+        private static readonly Color ColBorder = Color.FromArgb(234, 223, 211);    // #EADFD3
+        private static readonly Color ColMuted = Color.FromArgb(120, 113, 108);     // #78716C
+        private static readonly Color ColDisabledNav = Color.FromArgb(200, 170, 155); // #C8AA9B
 
         public ChartDrilldownDialog()
         {
@@ -140,7 +140,7 @@ namespace Farsight
 
             _gridOrders.DefaultCellStyle.Font = new Font("Segoe UI", 9f);
             _gridOrders.DefaultCellStyle.ForeColor = ColNavy;
-            _gridOrders.DefaultCellStyle.SelectionBackColor = Color.FromArgb(239, 246, 255);
+            _gridOrders.DefaultCellStyle.SelectionBackColor = Color.FromArgb(252, 244, 236);
             _gridOrders.DefaultCellStyle.SelectionForeColor = ColNavy;
             _gridOrders.DefaultCellStyle.Padding = new Padding(6, 0, 6, 0);
 
@@ -381,7 +381,7 @@ namespace Farsight
                 }
                 grid.DataSource = displayRows;
 
-                var footer = new Panel { Dock = DockStyle.Bottom, Height = 48, BackColor = Color.FromArgb(248, 250, 252) };
+                var footer = new Panel { Dock = DockStyle.Bottom, Height = 48, BackColor = Color.FromArgb(252, 248, 244) };
                 var btnOk = new Button { Text = "Close", UseMnemonic = false, Size = new Size(88, 30), Location = new Point(456, 9), DialogResult = DialogResult.OK };
                 Theme.ApplyPrimaryButton(btnOk);
                 footer.Controls.Add(btnOk);

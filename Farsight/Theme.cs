@@ -9,20 +9,23 @@ namespace Farsight
     public static class Theme
     {
         // Palette
-        public static readonly Color PrimaryBlue = ColorTranslator.FromHtml("#2563EB");
-        public static readonly Color PrimaryBlueHover = ColorTranslator.FromHtml("#1D4ED8");
-        public static readonly Color SidebarNavy = ColorTranslator.FromHtml("#0F172A");
-        public static readonly Color SidebarHover = ColorTranslator.FromHtml("#1E293B");
-        public static readonly Color SidebarDivider = ColorTranslator.FromHtml("#1E293B");
-        public static readonly Color SidebarMutedText = ColorTranslator.FromHtml("#94A3B8");
-        public static readonly Color SidebarItemText = ColorTranslator.FromHtml("#CBD5E1");
-        public static readonly Color PageBackground = ColorTranslator.FromHtml("#F1F5F9");
+        public static readonly Color PrimaryBlue = ColorTranslator.FromHtml("#7A1A1A");
+        public static readonly Color PrimaryBlueHover = ColorTranslator.FromHtml("#5E1010");
+        public static readonly Color SidebarNavy = ColorTranslator.FromHtml("#4A0404");
+        public static readonly Color SidebarHover = ColorTranslator.FromHtml("#6B0F0F");
+        public static readonly Color SidebarDivider = ColorTranslator.FromHtml("#6A2A2A");
+        public static readonly Color SidebarMutedText = ColorTranslator.FromHtml("#C8AA9B");
+        public static readonly Color SidebarItemText = ColorTranslator.FromHtml("#F5E6D8");
+        public static readonly Color SidebarCard = ColorTranslator.FromHtml("#5C1818");
+        public static readonly Color SidebarAccent = ColorTranslator.FromHtml("#FBBF24");
+        public static readonly Color SidebarAccentText = ColorTranslator.FromHtml("#3A0303");
+        public static readonly Color PageBackground = ColorTranslator.FromHtml("#FBF9F6");
         public static readonly Color CardWhite = ColorTranslator.FromHtml("#FFFFFF");
-        public static readonly Color CardBorder = ColorTranslator.FromHtml("#E2E8F0");
-        public static readonly Color TrackGray = ColorTranslator.FromHtml("#E2E8F0");
-        public static readonly Color BodyText = ColorTranslator.FromHtml("#0F172A");
-        public static readonly Color SecondaryText = ColorTranslator.FromHtml("#475569");
-        public static readonly Color MutedText = ColorTranslator.FromHtml("#64748B");
+        public static readonly Color CardBorder = ColorTranslator.FromHtml("#EADFD3");
+        public static readonly Color TrackGray = ColorTranslator.FromHtml("#EADFD3");
+        public static readonly Color BodyText = ColorTranslator.FromHtml("#1C1917");
+        public static readonly Color SecondaryText = ColorTranslator.FromHtml("#57534E");
+        public static readonly Color MutedText = ColorTranslator.FromHtml("#78716C");
         public static readonly Color ActionOrange = ColorTranslator.FromHtml("#C2410C");
         public static readonly Color ActionOrangeHover = ColorTranslator.FromHtml("#9A3412");
         public static readonly Color PositiveGreen = ColorTranslator.FromHtml("#15803D");
@@ -30,8 +33,8 @@ namespace Farsight
         public static readonly Color NegativeRedHover = ColorTranslator.FromHtml("#991B1B");
         public static readonly Color PromoBack = ColorTranslator.FromHtml("#FFF7ED");
         public static readonly Color PromoBorder = ColorTranslator.FromHtml("#FED7AA");
-        public static readonly Color RowAltColor = ColorTranslator.FromHtml("#F8FAFC");
-        public static readonly Color LightTint = ColorTranslator.FromHtml("#E9EFFD");
+        public static readonly Color RowAltColor = ColorTranslator.FromHtml("#FCF8F4");
+        public static readonly Color LightTint = ColorTranslator.FromHtml("#F6E7DA");
 
         // Typography
         public static readonly Font BodyFont = new Font("Segoe UI", 10f, FontStyle.Regular);
@@ -123,11 +126,11 @@ namespace Farsight
 
             if (isActive)
             {
-                btn.BackColor = PrimaryBlue;
-                btn.ForeColor = Color.White;
+                btn.BackColor = SidebarAccent;
+                btn.ForeColor = SidebarAccentText;
                 btn.Font = new Font("Segoe UI", 10f, FontStyle.Bold);
-                btn.FlatAppearance.MouseOverBackColor = PrimaryBlue;
-                btn.FlatAppearance.MouseDownBackColor = PrimaryBlueHover;
+                btn.FlatAppearance.MouseOverBackColor = SidebarAccent;
+                btn.FlatAppearance.MouseDownBackColor = SidebarAccent;
             }
             else
             {

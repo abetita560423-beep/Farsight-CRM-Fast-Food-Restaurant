@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -91,7 +91,7 @@ namespace Farsight
         {
             _searchPlaceholderActive = true;
             _txtSearch.Text = SearchPlaceholder;
-            _txtSearch.ForeColor = Color.FromArgb(148, 163, 184);
+            _txtSearch.ForeColor = Color.FromArgb(200, 170, 155);
 
             _txtSearch.Enter += (s, e) =>
             {
@@ -108,7 +108,7 @@ namespace Farsight
                 {
                     _searchPlaceholderActive = true;
                     _txtSearch.Text = SearchPlaceholder;
-                    _txtSearch.ForeColor = Color.FromArgb(148, 163, 184);
+                    _txtSearch.ForeColor = Color.FromArgb(200, 170, 155);
                 }
             };
             _txtSearch.TextChanged += (s, e) =>
@@ -284,7 +284,7 @@ namespace Farsight
             {
                 _lblDetCode.Text = "—";
                 _lblDetStatus.Text = "No Selection";
-                _lblDetStatus.BackColor = Color.FromArgb(241, 245, 249);
+                _lblDetStatus.BackColor = Color.FromArgb(251, 249, 246);
                 _lblDetStatus.ForeColor = Theme.MutedText;
                 _lblDetName.Text = "Select a branch";
                 _lblDetLocation.Text = "Click a branch on the left to view details and assign staff.";
@@ -387,7 +387,7 @@ namespace Farsight
                 int circleSize = 22;
                 int cx = e.CellBounds.Left + 8;
                 int cy = e.CellBounds.Top + (e.CellBounds.Height - circleSize) / 2;
-                using (var avatarBrush = new SolidBrush(isManager ? Color.FromArgb(37, 99, 235) : Color.FromArgb(71, 85, 105)))
+                using (var avatarBrush = new SolidBrush(isManager ? Color.FromArgb(122, 26, 26) : Color.FromArgb(87, 83, 78)))
                 {
                     g.FillEllipse(avatarBrush, cx, cy, circleSize, circleSize);
                 }
@@ -405,8 +405,8 @@ namespace Farsight
             }
             else if (colName == "Role")
             {
-                Color pillBg = isManager ? Color.FromArgb(219, 234, 254) : Color.FromArgb(241, 245, 249);
-                Color pillFg = isManager ? Color.FromArgb(37, 99, 235) : Color.FromArgb(71, 85, 105);
+                Color pillBg = isManager ? Color.FromArgb(246, 231, 218) : Color.FromArgb(251, 249, 246);
+                Color pillFg = isManager ? Color.FromArgb(122, 26, 26) : Color.FromArgb(87, 83, 78);
                 int pillH = 20;
                 int pillW = Math.Min(e.CellBounds.Width - 12, 68);
                 int px = e.CellBounds.Left + 6;

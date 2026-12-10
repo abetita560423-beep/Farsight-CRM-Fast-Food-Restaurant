@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -30,19 +30,19 @@ namespace Farsight
 
         private const string SearchPlaceholder = "Search products";
 
-        private static readonly Color ColBlue = Color.FromArgb(37, 99, 235);
-        private static readonly Color ColNavy = Color.FromArgb(15, 23, 42);
-        private static readonly Color ColBorder = Color.FromArgb(203, 213, 225);
-        private static readonly Color ColDivider = Color.FromArgb(241, 245, 249);
-        private static readonly Color ColSelectedBg = Color.FromArgb(239, 246, 255);
-        private static readonly Color ColPlaceholder = Color.FromArgb(148, 163, 184);
-        private static readonly Color ColSlate = Color.FromArgb(71, 85, 105);
+        private static readonly Color ColBlue = Color.FromArgb(122, 26, 26);
+        private static readonly Color ColNavy = Color.FromArgb(74, 4, 4);
+        private static readonly Color ColBorder = Color.FromArgb(214, 203, 190);
+        private static readonly Color ColDivider = Color.FromArgb(251, 249, 246);
+        private static readonly Color ColSelectedBg = Color.FromArgb(252, 244, 236);
+        private static readonly Color ColPlaceholder = Color.FromArgb(200, 170, 155);
+        private static readonly Color ColSlate = Color.FromArgb(87, 83, 78);
         private static readonly Color ColGreenBg = Color.FromArgb(220, 252, 231);
         private static readonly Color ColGreenFg = Color.FromArgb(22, 101, 52);
-        private static readonly Color ColGrayBg = Color.FromArgb(226, 232, 240);
-        private static readonly Color ColGrayFg = Color.FromArgb(51, 65, 85);
-        private static readonly Color ColPromoBg = Color.FromArgb(219, 234, 254);
-        private static readonly Color ColPromoFg = Color.FromArgb(29, 78, 216);
+        private static readonly Color ColGrayBg = Color.FromArgb(234, 223, 211);
+        private static readonly Color ColGrayFg = Color.FromArgb(68, 64, 60);
+        private static readonly Color ColPromoBg = Color.FromArgb(246, 231, 218);
+        private static readonly Color ColPromoFg = Color.FromArgb(94, 16, 16);
 
         public AdminProductsView()
         {

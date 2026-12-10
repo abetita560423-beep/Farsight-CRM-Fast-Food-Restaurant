@@ -1,4 +1,4 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class CustomerActionDialog
     {
@@ -97,7 +97,7 @@ namespace Farsight
             // 
             // _headerPanel
             // 
-            this._headerPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._headerPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(74)))), ((int)(((byte)(4)))), ((int)(((byte)(4)))));
             this._headerPanel.Controls.Add(this._lblSubtitle);
             this._headerPanel.Controls.Add(this._lblTitle);
             this._headerPanel.Controls.Add(this._lblCategory);
@@ -111,7 +111,7 @@ namespace Farsight
             // 
             this._lblCategory.AutoSize = true;
             this._lblCategory.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
-            this._lblCategory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(147)))), ((int)(((byte)(197)))), ((int)(((byte)(253)))));
+            this._lblCategory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(191)))), ((int)(((byte)(36)))));
             this._lblCategory.Location = new System.Drawing.Point(24, 12);
             this._lblCategory.Name = "_lblCategory";
             this._lblCategory.Size = new System.Drawing.Size(108, 13);
@@ -135,7 +135,7 @@ namespace Farsight
             // 
             this._lblSubtitle.AutoSize = true;
             this._lblSubtitle.Font = new System.Drawing.Font("Segoe UI", 8.5F);
-            this._lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(148)))), ((int)(((byte)(163)))), ((int)(((byte)(184)))));
+            this._lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(170)))), ((int)(((byte)(155)))));
             this._lblSubtitle.Location = new System.Drawing.Point(24, 54);
             this._lblSubtitle.Name = "_lblSubtitle";
             this._lblSubtitle.Size = new System.Drawing.Size(110, 15);
@@ -189,10 +189,10 @@ namespace Farsight
             this._btnCancel.BackColor = System.Drawing.Color.White;
             this._btnCancel.Cursor = System.Windows.Forms.Cursors.Hand;
             this._btnCancel.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this._btnCancel.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnCancel.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnCancel.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this._btnCancel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnCancel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnCancel.Location = new System.Drawing.Point(270, 13);
             this._btnCancel.Margin = new System.Windows.Forms.Padding(0);
             this._btnCancel.Name = "_btnCancel";
@@ -252,7 +252,7 @@ namespace Farsight
             // 
             // _multiBanner
             // 
-            this._multiBanner.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(239)))), ((int)(((byte)(246)))), ((int)(((byte)(255)))));
+            this._multiBanner.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(252)))), ((int)(((byte)(244)))), ((int)(((byte)(236)))));
             this._multiBanner.Controls.Add(this._lblMultiNames);
             this._multiBanner.Controls.Add(this._lblMultiHeading);
             this._multiBanner.Location = new System.Drawing.Point(24, 16);
@@ -268,7 +268,7 @@ namespace Farsight
             this._lblMultiHeading.AutoSize = true;
             this._lblMultiHeading.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblMultiHeading.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._lblMultiHeading.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
+            this._lblMultiHeading.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(16)))), ((int)(((byte)(16)))));
             this._lblMultiHeading.Location = new System.Drawing.Point(12, 8);
             this._lblMultiHeading.Name = "_lblMultiHeading";
             this._lblMultiHeading.Size = new System.Drawing.Size(134, 15);
@@ -280,7 +280,7 @@ namespace Farsight
             // 
             this._lblMultiNames.Dock = System.Windows.Forms.DockStyle.Fill;
             this._lblMultiNames.Font = new System.Drawing.Font("Segoe UI", 8.25F);
-            this._lblMultiNames.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._lblMultiNames.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._lblMultiNames.Location = new System.Drawing.Point(12, 23);
             this._lblMultiNames.Name = "_lblMultiNames";
             this._lblMultiNames.Size = new System.Drawing.Size(430, 21);
@@ -289,7 +289,7 @@ namespace Farsight
             // 
             // _snapshotCard
             // 
-            this._snapshotCard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this._snapshotCard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(251)))), ((int)(((byte)(249)))), ((int)(((byte)(246)))));
             this._snapshotCard.Controls.Add(this._lblSnapFoot);
             this._snapshotCard.Controls.Add(this._snapshotGrid);
             this._snapshotCard.Location = new System.Drawing.Point(24, 16);
@@ -323,7 +323,7 @@ namespace Farsight
             // 
             this._statLastOrder.Dock = System.Windows.Forms.DockStyle.Fill;
             this._statLastOrder.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._statLastOrder.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._statLastOrder.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._statLastOrder.Location = new System.Drawing.Point(3, 0);
             this._statLastOrder.Name = "_statLastOrder";
             this._statLastOrder.Size = new System.Drawing.Size(110, 42);
@@ -335,7 +335,7 @@ namespace Farsight
             // 
             this._statOrders.Dock = System.Windows.Forms.DockStyle.Fill;
             this._statOrders.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._statOrders.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._statOrders.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._statOrders.Location = new System.Drawing.Point(119, 0);
             this._statOrders.Name = "_statOrders";
             this._statOrders.Size = new System.Drawing.Size(75, 42);
@@ -347,7 +347,7 @@ namespace Farsight
             // 
             this._statSpent.Dock = System.Windows.Forms.DockStyle.Fill;
             this._statSpent.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._statSpent.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._statSpent.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._statSpent.Location = new System.Drawing.Point(200, 0);
             this._statSpent.Name = "_statSpent";
             this._statSpent.Size = new System.Drawing.Size(131, 42);
@@ -359,7 +359,7 @@ namespace Farsight
             // 
             this._statPoints.Dock = System.Windows.Forms.DockStyle.Fill;
             this._statPoints.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this._statPoints.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._statPoints.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._statPoints.Location = new System.Drawing.Point(337, 0);
             this._statPoints.Name = "_statPoints";
             this._statPoints.Size = new System.Drawing.Size(90, 42);
@@ -371,7 +371,7 @@ namespace Farsight
             // 
             this._lblSnapFoot.Dock = System.Windows.Forms.DockStyle.Bottom;
             this._lblSnapFoot.Font = new System.Drawing.Font("Segoe UI", 7.75F, System.Drawing.FontStyle.Italic);
-            this._lblSnapFoot.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this._lblSnapFoot.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(113)))), ((int)(((byte)(108)))));
             this._lblSnapFoot.Location = new System.Drawing.Point(12, 54);
             this._lblSnapFoot.Name = "_lblSnapFoot";
             this._lblSnapFoot.Size = new System.Drawing.Size(430, 16);
@@ -395,7 +395,7 @@ namespace Farsight
             // 
             this._lblActionTitle.AutoSize = true;
             this._lblActionTitle.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblActionTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
+            this._lblActionTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
             this._lblActionTitle.Location = new System.Drawing.Point(0, 0);
             this._lblActionTitle.Name = "_lblActionTitle";
             this._lblActionTitle.Size = new System.Drawing.Size(78, 15);
@@ -418,7 +418,7 @@ namespace Farsight
             this._txtTitle.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this._txtTitle.Dock = System.Windows.Forms.DockStyle.Fill;
             this._txtTitle.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this._txtTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._txtTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._txtTitle.Location = new System.Drawing.Point(12, 9);
             this._txtTitle.Name = "_txtTitle";
             this._txtTitle.Size = new System.Drawing.Size(430, 18);
@@ -453,7 +453,7 @@ namespace Farsight
             // 
             this._lblRewardProduct.AutoSize = true;
             this._lblRewardProduct.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblRewardProduct.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
+            this._lblRewardProduct.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
             this._lblRewardProduct.Location = new System.Drawing.Point(0, 0);
             this._lblRewardProduct.Name = "_lblRewardProduct";
             this._lblRewardProduct.Size = new System.Drawing.Size(134, 15);
@@ -516,7 +516,7 @@ namespace Farsight
             // 
             this._lblDiscount.AutoSize = true;
             this._lblDiscount.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblDiscount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
+            this._lblDiscount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
             this._lblDiscount.Location = new System.Drawing.Point(0, 0);
             this._lblDiscount.Name = "_lblDiscount";
             this._lblDiscount.Size = new System.Drawing.Size(80, 15);
@@ -528,7 +528,7 @@ namespace Farsight
             // 
             this._lblValidDays.AutoSize = true;
             this._lblValidDays.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblValidDays.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
+            this._lblValidDays.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
             this._lblValidDays.Location = new System.Drawing.Point(324, 0);
             this._lblValidDays.Name = "_lblValidDays";
             this._lblValidDays.Size = new System.Drawing.Size(96, 15);
@@ -540,10 +540,10 @@ namespace Farsight
             // 
             this._btnDisc10.BackColor = System.Drawing.Color.White;
             this._btnDisc10.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnDisc10.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnDisc10.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnDisc10.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnDisc10.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._btnDisc10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnDisc10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnDisc10.Location = new System.Drawing.Point(0, 20);
             this._btnDisc10.Name = "_btnDisc10";
             this._btnDisc10.Size = new System.Drawing.Size(60, 40);
@@ -554,9 +554,9 @@ namespace Farsight
             // 
             // _btnDisc15
             // 
-            this._btnDisc15.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this._btnDisc15.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(26)))), ((int)(((byte)(26)))));
             this._btnDisc15.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnDisc15.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this._btnDisc15.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(26)))), ((int)(((byte)(26)))));
             this._btnDisc15.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnDisc15.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this._btnDisc15.ForeColor = System.Drawing.Color.White;
@@ -572,10 +572,10 @@ namespace Farsight
             // 
             this._btnDisc20.BackColor = System.Drawing.Color.White;
             this._btnDisc20.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnDisc20.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnDisc20.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnDisc20.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnDisc20.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._btnDisc20.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnDisc20.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnDisc20.Location = new System.Drawing.Point(136, 20);
             this._btnDisc20.Name = "_btnDisc20";
             this._btnDisc20.Size = new System.Drawing.Size(60, 40);
@@ -599,7 +599,7 @@ namespace Farsight
             this._txtDiscount.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this._txtDiscount.Dock = System.Windows.Forms.DockStyle.Fill;
             this._txtDiscount.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this._txtDiscount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._txtDiscount.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._txtDiscount.Location = new System.Drawing.Point(10, 9);
             this._txtDiscount.MaxLength = 5;
             this._txtDiscount.Name = "_txtDiscount";
@@ -622,7 +622,7 @@ namespace Farsight
             this._txtValidDays.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this._txtValidDays.Dock = System.Windows.Forms.DockStyle.Fill;
             this._txtValidDays.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this._txtValidDays.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._txtValidDays.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._txtValidDays.Location = new System.Drawing.Point(10, 9);
             this._txtValidDays.MaxLength = 3;
             this._txtValidDays.Name = "_txtValidDays";
@@ -662,7 +662,7 @@ namespace Farsight
             // 
             this._lblBonusPts.AutoSize = true;
             this._lblBonusPts.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblBonusPts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
+            this._lblBonusPts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
             this._lblBonusPts.Location = new System.Drawing.Point(0, 0);
             this._lblBonusPts.Name = "_lblBonusPts";
             this._lblBonusPts.Size = new System.Drawing.Size(86, 15);
@@ -674,10 +674,10 @@ namespace Farsight
             // 
             this._btnPts25.BackColor = System.Drawing.Color.White;
             this._btnPts25.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnPts25.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnPts25.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnPts25.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnPts25.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._btnPts25.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnPts25.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnPts25.Location = new System.Drawing.Point(0, 20);
             this._btnPts25.Name = "_btnPts25";
             this._btnPts25.Size = new System.Drawing.Size(72, 40);
@@ -688,9 +688,9 @@ namespace Farsight
             // 
             // _btnPts50
             // 
-            this._btnPts50.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this._btnPts50.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(26)))), ((int)(((byte)(26)))));
             this._btnPts50.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnPts50.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this._btnPts50.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(26)))), ((int)(((byte)(26)))));
             this._btnPts50.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnPts50.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this._btnPts50.ForeColor = System.Drawing.Color.White;
@@ -706,10 +706,10 @@ namespace Farsight
             // 
             this._btnPts100.BackColor = System.Drawing.Color.White;
             this._btnPts100.Cursor = System.Windows.Forms.Cursors.Hand;
-            this._btnPts100.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnPts100.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnPts100.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnPts100.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._btnPts100.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnPts100.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnPts100.Location = new System.Drawing.Point(160, 20);
             this._btnPts100.Name = "_btnPts100";
             this._btnPts100.Size = new System.Drawing.Size(78, 40);
@@ -733,7 +733,7 @@ namespace Farsight
             this._txtPoints.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this._txtPoints.Dock = System.Windows.Forms.DockStyle.Fill;
             this._txtPoints.Font = new System.Drawing.Font("Segoe UI", 9.75F);
-            this._txtPoints.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._txtPoints.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._txtPoints.Location = new System.Drawing.Point(12, 9);
             this._txtPoints.MaxLength = 6;
             this._txtPoints.Name = "_txtPoints";
@@ -771,7 +771,7 @@ namespace Farsight
             // 
             this._lblReason.AutoSize = true;
             this._lblReason.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-            this._lblReason.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(85)))), ((int)(((byte)(105)))));
+            this._lblReason.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(87)))), ((int)(((byte)(83)))), ((int)(((byte)(78)))));
             this._lblReason.Location = new System.Drawing.Point(0, 0);
             this._lblReason.Name = "_lblReason";
             this._lblReason.Size = new System.Drawing.Size(58, 15);
@@ -782,7 +782,7 @@ namespace Farsight
             // _lblReasonCounter
             // 
             this._lblReasonCounter.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold);
-            this._lblReasonCounter.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(116)))), ((int)(((byte)(139)))));
+            this._lblReasonCounter.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(113)))), ((int)(((byte)(108)))));
             this._lblReasonCounter.Location = new System.Drawing.Point(280, 1);
             this._lblReasonCounter.Name = "_lblReasonCounter";
             this._lblReasonCounter.Size = new System.Drawing.Size(174, 15);
@@ -814,7 +814,7 @@ namespace Farsight
             this._txtReason.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this._txtReason.Dock = System.Windows.Forms.DockStyle.Fill;
             this._txtReason.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this._txtReason.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this._txtReason.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(25)))), ((int)(((byte)(23)))));
             this._txtReason.Location = new System.Drawing.Point(12, 8);
             this._txtReason.MaxLength = 900;
             this._txtReason.Multiline = true;

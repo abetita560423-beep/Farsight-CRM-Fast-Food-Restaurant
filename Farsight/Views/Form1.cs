@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Threading.Tasks;
@@ -139,8 +139,38 @@ namespace Farsight
             };
             _lblPageTitle.UseMnemonic = false;
             _lblPageSubtitle.UseMnemonic = false;
-            Theme.ApplySecondaryButton(_btnLogout);
+            StyleSidebarUserCard();
             _btnLogout.Click += (s, e) => SwitchActor();
+        }
+
+        private void StyleSidebarUserCard()
+        {
+            ApplyRoundedRegion(_userCard, 12);
+            ApplyRoundedRegion(_lblAvatar, _lblAvatar.Width);
+            ApplyRoundedRegion(_lblRoleBadge, 8);
+            ApplyRoundedRegion(_btnLogout, 8);
+        }
+
+        private static void ApplyRoundedRegion(Control control, int radius)
+        {
+            int d = Math.Max(2, Math.Min(radius, Math.Min(control.Width, control.Height)));
+            using (var path = new System.Drawing.Drawing2D.GraphicsPath())
+            {
+                path.AddArc(0, 0, d, d, 180, 90);
+                path.AddArc(control.Width - d, 0, d, d, 270, 90);
+                path.AddArc(control.Width - d, control.Height - d, d, d, 0, 90);
+                path.AddArc(0, control.Height - d, d, d, 90, 90);
+                path.CloseFigure();
+                control.Region = new Region(path);
+            }
+        }
+
+        private static string GetInitials(string fullName)
+        {
+            if (string.IsNullOrWhiteSpace(fullName)) return "U";
+            var parts = fullName.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+            if (parts.Length == 1) return parts[0].Substring(0, 1).ToUpperInvariant();
+            return (parts[0].Substring(0, 1) + parts[parts.Length - 1].Substring(0, 1)).ToUpperInvariant();
         }
 
         private void BuildAllScreens()
@@ -417,7 +447,7 @@ namespace Farsight
             _btnRequestLoyaltyPoints.Enabled = canReq;
             _btnRequestLoyaltyPoints.BackColor = canReq
                 ? Color.FromArgb(194, 65, 12)
-                : Color.FromArgb(203, 213, 225);
+                : Color.FromArgb(214, 203, 190);
         }
 
         private void UpdateCancelMyRequestButtonState()
@@ -476,8 +506,8 @@ namespace Farsight
             if (cfg == null) return;
 
             _lblRoleBadge.Text = cfg.RoleBadgeText;
-            _lblRoleBadge.BackColor = Theme.ActionOrange;
-            _lblCompanyInfo.Text = $"Company: {cfg.CompanyDisplayName}";
+            _lblRoleBadge.BackColor = Theme.SidebarAccent;
+            _lblAvatar.Text = GetInitials(cfg.FullName);
             _lblSideUser.Text = cfg.FullName;
             _lblSideCompany.Text = cfg.CompanyDisplayName;
 

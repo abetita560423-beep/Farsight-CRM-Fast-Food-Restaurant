@@ -1,4 +1,4 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class AdminPromotionsView
     {
@@ -47,14 +47,14 @@ namespace Farsight
 
             this._lblTitle.AutoSize = true;
             this._lblTitle.Font = new System.Drawing.Font("Segoe UI", 11.5F, System.Drawing.FontStyle.Bold);
-            this._lblTitle.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this._lblTitle.ForeColor = System.Drawing.Color.FromArgb(28, 25, 23);
             this._lblTitle.Location = new System.Drawing.Point(0, 9);
             this._lblTitle.Name = "_lblTitle";
             this._lblTitle.Text = "Active Promotions (Read-Only)";
             this._lblTitle.UseMnemonic = false;
 
             this._btnRefresh.BackColor = System.Drawing.Color.White;
-            this._btnRefresh.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
+            this._btnRefresh.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(234, 223, 211);
             this._btnRefresh.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnRefresh.Location = new System.Drawing.Point(280, 4);
             this._btnRefresh.Name = "_btnRefresh";
@@ -64,7 +64,7 @@ namespace Farsight
 
             this._lblEmpty.Dock = System.Windows.Forms.DockStyle.Fill;
             this._lblEmpty.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this._lblEmpty.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this._lblEmpty.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
             this._lblEmpty.Name = "_lblEmpty";
             this._lblEmpty.Text = "No active promotions right now.";
             this._lblEmpty.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -78,7 +78,7 @@ namespace Farsight
             this._grid.ReadOnly = true;
             this._grid.RowHeadersVisible = false;
 
-            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.BackColor = System.Drawing.Color.FromArgb(251, 249, 246);
             this.Controls.Add(this._card);
             this.Name = "AdminPromotionsView";
             this.Size = new System.Drawing.Size(980, 600);

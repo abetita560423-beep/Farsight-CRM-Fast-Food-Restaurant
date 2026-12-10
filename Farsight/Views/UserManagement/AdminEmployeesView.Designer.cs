@@ -1,4 +1,4 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class AdminEmployeesView
     {
@@ -60,7 +60,7 @@ namespace Farsight
             this._btnCreate.UseVisualStyleBackColor = false;
 
             this._btnEdit.BackColor = System.Drawing.Color.White;
-            this._btnEdit.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
+            this._btnEdit.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(234, 223, 211);
             this._btnEdit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnEdit.Location = new System.Drawing.Point(158, 5);
             this._btnEdit.Name = "_btnEdit";
@@ -69,7 +69,7 @@ namespace Farsight
             this._btnEdit.UseVisualStyleBackColor = false;
 
             this._btnResetPwd.BackColor = System.Drawing.Color.White;
-            this._btnResetPwd.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
+            this._btnResetPwd.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(234, 223, 211);
             this._btnResetPwd.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnResetPwd.Location = new System.Drawing.Point(292, 5);
             this._btnResetPwd.Name = "_btnResetPwd";
@@ -77,10 +77,10 @@ namespace Farsight
             this._btnResetPwd.Text = "Reset Password";
             this._btnResetPwd.UseVisualStyleBackColor = false;
 
-            this._lblStatus.BackColor = System.Drawing.Color.FromArgb(239, 246, 255);
+            this._lblStatus.BackColor = System.Drawing.Color.FromArgb(252, 244, 236);
             this._lblStatus.Dock = System.Windows.Forms.DockStyle.Top;
             this._lblStatus.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblStatus.ForeColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this._lblStatus.ForeColor = System.Drawing.Color.FromArgb(122, 26, 26);
             this._lblStatus.Height = 30;
             this._lblStatus.Name = "_lblStatus";
             this._lblStatus.Padding = new System.Windows.Forms.Padding(10, 0, 10, 0);
@@ -94,7 +94,7 @@ namespace Farsight
             this._grid.ReadOnly = true;
             this._grid.RowHeadersVisible = false;
 
-            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.BackColor = System.Drawing.Color.FromArgb(251, 249, 246);
             this.Controls.Add(this._card);
             this.Name = "AdminEmployeesView";
             this.Size = new System.Drawing.Size(980, 620);

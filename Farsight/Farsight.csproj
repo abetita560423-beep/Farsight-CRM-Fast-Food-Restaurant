@@ -262,6 +262,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <EmbeddedResource Include="Views\BranchPerformance\AdminBranchPerfView.resx">
       <DependentUpon>AdminBranchPerfView.cs</DependentUpon>
@@ -305,6 +306,9 @@
     <EmbeddedResource Include="Views\UserManagement\AdminEmployeesView.resx">
       <DependentUpon>AdminEmployeesView.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserManagement\LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Views\ViewProductPromotion\AdminPromotionsView.resx">
       <DependentUpon>AdminPromotionsView.cs</DependentUpon>
     </EmbeddedResource>
@@ -323,6 +327,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1600w-kqa1wBovoPM.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

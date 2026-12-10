@@ -1,4 +1,4 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class CreateOrderDialog
     {
@@ -83,7 +83,7 @@ namespace Farsight
             this.SuspendLayout();
 
             // _header
-            this._header.BackColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this._header.BackColor = System.Drawing.Color.FromArgb(122, 26, 26);
             this._header.Controls.Add(this._lblHeaderTitle);
             this._header.Dock = System.Windows.Forms.DockStyle.Top;
             this._header.Height = 58;
@@ -111,7 +111,7 @@ namespace Farsight
             this._lblError.Visible = false;
 
             // _footer
-            this._footer.BackColor = System.Drawing.Color.FromArgb(248, 250, 252);
+            this._footer.BackColor = System.Drawing.Color.FromArgb(252, 248, 244);
             this._footer.Controls.Add(this._btnCancel);
             this._footer.Controls.Add(this._btnSubmit);
             this._footer.Dock = System.Windows.Forms.DockStyle.Bottom;
@@ -121,7 +121,7 @@ namespace Farsight
             // _btnCancel
             this._btnCancel.BackColor = System.Drawing.Color.White;
             this._btnCancel.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this._btnCancel.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
+            this._btnCancel.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(234, 223, 211);
             this._btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnCancel.Location = new System.Drawing.Point(446, 13);
             this._btnCancel.Name = "_btnCancel";
@@ -162,7 +162,7 @@ namespace Farsight
             // _lblPromo
             this._lblPromo.AutoSize = true;
             this._lblPromo.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblPromo.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
+            this._lblPromo.ForeColor = System.Drawing.Color.FromArgb(87, 83, 78);
             this._lblPromo.Location = new System.Drawing.Point(20, 32);
             this._lblPromo.Name = "_lblPromo";
             this._lblPromo.Text = "Promo Discount: None";
@@ -171,7 +171,7 @@ namespace Farsight
             // _lblPointsDisc
             this._lblPointsDisc.AutoSize = true;
             this._lblPointsDisc.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblPointsDisc.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
+            this._lblPointsDisc.ForeColor = System.Drawing.Color.FromArgb(87, 83, 78);
             this._lblPointsDisc.Location = new System.Drawing.Point(20, 52);
             this._lblPointsDisc.Name = "_lblPointsDisc";
             this._lblPointsDisc.Text = "Loyalty Points Discount: ₱0.00";
@@ -180,7 +180,7 @@ namespace Farsight
             // _lblTotal
             this._lblTotal.AutoSize = true;
             this._lblTotal.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this._lblTotal.ForeColor = System.Drawing.Color.FromArgb(15, 23, 42);
+            this._lblTotal.ForeColor = System.Drawing.Color.FromArgb(28, 25, 23);
             this._lblTotal.Location = new System.Drawing.Point(20, 74);
             this._lblTotal.Name = "_lblTotal";
             this._lblTotal.Text = "Total: ₱0.00";
@@ -230,7 +230,7 @@ namespace Farsight
             // _lblPointsAvail
             this._lblPointsAvail.AutoSize = true;
             this._lblPointsAvail.Font = new System.Drawing.Font("Segoe UI", 8.75F, System.Drawing.FontStyle.Bold);
-            this._lblPointsAvail.ForeColor = System.Drawing.Color.FromArgb(71, 85, 105);
+            this._lblPointsAvail.ForeColor = System.Drawing.Color.FromArgb(87, 83, 78);
             this._lblPointsAvail.Location = new System.Drawing.Point(0, 62);
             this._lblPointsAvail.Name = "_lblPointsAvail";
             this._lblPointsAvail.Text = "Loyalty Points: Walk-in customer (not eligible)";
@@ -310,7 +310,7 @@ namespace Farsight
             this._numQty.Value = new decimal(new int[] { 1, 0, 0, 0 });
 
             // _btnAdd
-            this._btnAdd.BackColor = System.Drawing.Color.FromArgb(37, 99, 235);
+            this._btnAdd.BackColor = System.Drawing.Color.FromArgb(122, 26, 26);
             this._btnAdd.FlatAppearance.BorderSize = 0;
             this._btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnAdd.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
@@ -323,7 +323,7 @@ namespace Farsight
 
             // _btnRemove
             this._btnRemove.BackColor = System.Drawing.Color.White;
-            this._btnRemove.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(226, 232, 240);
+            this._btnRemove.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(234, 223, 211);
             this._btnRemove.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnRemove.Location = new System.Drawing.Point(538, 181);
             this._btnRemove.Name = "_btnRemove";

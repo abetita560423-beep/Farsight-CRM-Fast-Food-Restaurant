@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Threading.Tasks;
@@ -23,11 +23,11 @@ namespace Farsight
         private bool _isSaving = false;
         private bool _allowCloseWithoutPrompt = false;
 
-        private static readonly Color ColBlue = Color.FromArgb(37, 99, 235);
-        private static readonly Color ColBorder = Color.FromArgb(203, 213, 225);
-        private static readonly Color ColDivider = Color.FromArgb(226, 232, 240);
-        private static readonly Color ColNavy = Color.FromArgb(15, 23, 42);
-        private static readonly Color ColPlaceholder = Color.FromArgb(148, 163, 184);
+        private static readonly Color ColBlue = Color.FromArgb(122, 26, 26);
+        private static readonly Color ColBorder = Color.FromArgb(214, 203, 190);
+        private static readonly Color ColDivider = Color.FromArgb(234, 223, 211);
+        private static readonly Color ColNavy = Color.FromArgb(74, 4, 4);
+        private static readonly Color ColPlaceholder = Color.FromArgb(200, 170, 155);
         private static readonly Color ColOrange = Color.FromArgb(194, 65, 12);
         private static readonly Color ColOrangeDisabled = Color.FromArgb(253, 186, 116);
 
@@ -266,7 +266,7 @@ namespace Farsight
                 _btnStatusActive.ForeColor = Color.White;
                 _btnStatusActive.FlatAppearance.BorderColor = ColBlue;
                 _btnStatusArchived.BackColor = Color.White;
-                _btnStatusArchived.ForeColor = Color.FromArgb(71, 85, 105);
+                _btnStatusArchived.ForeColor = Color.FromArgb(87, 83, 78);
                 _btnStatusArchived.FlatAppearance.BorderColor = ColBorder;
             }
             else
@@ -275,7 +275,7 @@ namespace Farsight
                 _btnStatusArchived.ForeColor = Color.White;
                 _btnStatusArchived.FlatAppearance.BorderColor = Color.FromArgb(220, 38, 38);
                 _btnStatusActive.BackColor = Color.White;
-                _btnStatusActive.ForeColor = Color.FromArgb(71, 85, 105);
+                _btnStatusActive.ForeColor = Color.FromArgb(87, 83, 78);
                 _btnStatusActive.FlatAppearance.BorderColor = ColBorder;
             }
         }

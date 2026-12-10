@@ -1,4 +1,4 @@
-namespace Farsight
+﻿namespace Farsight
 {
     partial class RecordModalForm
     {
@@ -42,7 +42,7 @@ namespace Farsight
             // 
             // _headerPanel
             // 
-            this._headerPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
+            this._headerPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(16)))), ((int)(((byte)(16)))));
             this._headerPanel.Controls.Add(this._lblTitle);
             this._headerPanel.Controls.Add(this._lblSub);
             this._headerPanel.Dock = System.Windows.Forms.DockStyle.Top;
@@ -68,7 +68,7 @@ namespace Farsight
             // 
             this._lblSub.AutoSize = true;
             this._lblSub.Font = new System.Drawing.Font("Segoe UI", 8.75F);
-            this._lblSub.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(219)))), ((int)(((byte)(234)))), ((int)(((byte)(254)))));
+            this._lblSub.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(246)))), ((int)(((byte)(231)))), ((int)(((byte)(218)))));
             this._lblSub.Location = new System.Drawing.Point(25, 42);
             this._lblSub.Name = "_lblSub";
             this._lblSub.Size = new System.Drawing.Size(196, 15);
@@ -78,7 +78,7 @@ namespace Farsight
             // 
             // _footerPanel
             // 
-            this._footerPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this._footerPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(252)))), ((int)(((byte)(248)))), ((int)(((byte)(244)))));
             this._footerPanel.Controls.Add(this._footerFlow);
             this._footerPanel.Dock = System.Windows.Forms.DockStyle.Bottom;
             this._footerPanel.Location = new System.Drawing.Point(0, 476);
@@ -88,7 +88,7 @@ namespace Farsight
             // 
             // _footerFlow
             // 
-            this._footerFlow.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this._footerFlow.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(252)))), ((int)(((byte)(248)))), ((int)(((byte)(244)))));
             this._footerFlow.Controls.Add(this._btnSave);
             this._footerFlow.Controls.Add(this._btnCancel);
             this._footerFlow.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -102,7 +102,7 @@ namespace Farsight
             // 
             // _btnSave
             // 
-            this._btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
+            this._btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(16)))), ((int)(((byte)(16)))));
             this._btnSave.FlatAppearance.BorderSize = 0;
             this._btnSave.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnSave.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
@@ -119,10 +119,10 @@ namespace Farsight
             // 
             this._btnCancel.BackColor = System.Drawing.Color.White;
             this._btnCancel.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this._btnCancel.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(203)))), ((int)(((byte)(213)))), ((int)(((byte)(225)))));
+            this._btnCancel.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(203)))), ((int)(((byte)(190)))));
             this._btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this._btnCancel.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this._btnCancel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this._btnCancel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(64)))), ((int)(((byte)(60)))));
             this._btnCancel.Location = new System.Drawing.Point(242, 14);
             this._btnCancel.Margin = new System.Windows.Forms.Padding(0);
             this._btnCancel.Name = "_btnCancel";
