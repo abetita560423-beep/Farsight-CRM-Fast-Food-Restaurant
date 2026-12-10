@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ani/Farsight.api.csproj" Id="414e96cc-fedf-4860-90e5-d32a778b51fe" />
+  <Project Path="domain/Farsight.domain.csproj" Id="01945196-b73a-446d-b794-39f4e00bd49c" />
+  <Project Path="Farsight/Farsight.csproj" Id="fb4ac01a-f1ea-43cc-bd44-9f82441a9ea1" />
+  <Project Path="infrastructure/Farsight.infrastructure.csproj" Id="52cc080b-e8f5-46cc-a1c2-015843097d39" />
+</Solution>

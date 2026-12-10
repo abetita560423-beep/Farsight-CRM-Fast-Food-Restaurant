@@ -1,0 +1,280 @@
+@Farsight.api_HostAddress = https://localhost:7292
+
+###############################################################################
+# 1. AUTHENTICATION & USERS (/api/auth)
+###############################################################################
+
+### Login as SuperAdmin
+POST {{Farsight.api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "superadmin@farsight.com",
+  "password": "Password123!"
+}
+
+### Login as Admin (Franchise Owner)
+POST {{Farsight.api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@farsight.com",
+  "password": "Password123!"
+}
+
+### Login as Manager (Store Manager)
+POST {{Farsight.api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "manager@farsight.com",
+  "password": "Password123!"
+}
+
+### Login as Staff (Cashier)
+POST {{Farsight.api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "staff@farsight.com",
+  "password": "Password123!"
+}
+
+### Get Users (SuperAdmin - all users across tenants)
+GET {{Farsight.api_HostAddress}}/api/auth/users
+X-Role: SuperAdmin
+Accept: application/json
+
+### Get Users (Admin - scoped to tenant Company 1)
+GET {{Farsight.api_HostAddress}}/api/auth/users
+X-Role: Admin
+X-CompanyId: 1
+Accept: application/json
+
+### Create User (Admin creates a new Staff member for Company 1)
+POST {{Farsight.api_HostAddress}}/api/auth/users
+X-Role: Admin
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "fullName": "Jane Doe",
+  "email": "jane@farsight.com",
+  "password": "Password123!",
+  "role": "Staff",
+  "companyId": 1
+}
+
+
+###############################################################################
+# 2. TENANTS & CLOUD DATABASES (/api/tenants) - SuperAdmin Only
+###############################################################################
+
+### Get All Companies (Tenants)
+GET {{Farsight.api_HostAddress}}/api/tenants/companies
+X-Role: SuperAdmin
+Accept: application/json
+
+### Create New Company (Tenant)
+POST {{Farsight.api_HostAddress}}/api/tenants/companies
+X-Role: SuperAdmin
+Content-Type: application/json
+
+{
+  "companyCode": "COMP002",
+  "companyName": "Burger Queen Franchise",
+  "isActive": true
+}
+
+### Get All Tenant Databases (Local + MonsterASP Cloud)
+GET {{Farsight.api_HostAddress}}/api/tenants/databases
+X-Role: SuperAdmin
+Accept: application/json
+
+### Register Local Tenant Database (Windows Auth)
+POST {{Farsight.api_HostAddress}}/api/tenants/databases
+X-Role: SuperAdmin
+Content-Type: application/json
+
+{
+  "companyId": 1,
+  "serverName": ".\\SQLEXPRESS",
+  "databaseName": "Farsight_TenantA",
+  "isActive": true
+}
+
+### Register MonsterASP Cloud Tenant Database (SQL Auth)
+POST {{Farsight.api_HostAddress}}/api/tenants/databases
+X-Role: SuperAdmin
+Content-Type: application/json
+
+{
+  "companyId": 2,
+  "serverName": "mssql1.monsterasp.net",
+  "databaseName": "farsight_tenant_b",
+  "userId": "db66562",
+  "password": "Ex6_n9#YZb3%",
+  "isActive": true
+}
+
+
+###############################################################################
+# 3. PRODUCTS CRUD (/api/products) - Tenant Scoped via X-CompanyId
+###############################################################################
+
+### Get All Products (Admin, Manager, Staff)
+GET {{Farsight.api_HostAddress}}/api/products
+X-Role: Staff
+X-CompanyId: 1
+Accept: application/json
+
+### Create Product (Admin Only)
+POST {{Farsight.api_HostAddress}}/api/products
+X-Role: Admin
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "productCode": "BRG-002",
+  "productName": "Double Cheese Burger",
+  "unitPrice": 125.00,
+  "isActive": true
+}
+
+### Update Product (Admin Only)
+PUT {{Farsight.api_HostAddress}}/api/products/1
+X-Role: Admin
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "productName": "Classic Cheeseburger",
+  "unitPrice": 105.00,
+  "isActive": true
+}
+
+### Delete Product (Admin Only)
+DELETE {{Farsight.api_HostAddress}}/api/products/99
+X-Role: Admin
+X-CompanyId: 1
+
+
+###############################################################################
+# 4. CUSTOMERS CRUD (/api/customers) - Tenant Scoped via X-CompanyId
+###############################################################################
+
+### Get All Customers (Admin, Manager, Staff)
+GET {{Farsight.api_HostAddress}}/api/customers
+X-Role: Staff
+X-CompanyId: 1
+Accept: application/json
+
+### Create Customer (Admin, Staff)
+POST {{Farsight.api_HostAddress}}/api/customers
+X-Role: Staff
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "customerCode": "CUST-002",
+  "customerName": "Pedro Penduko",
+  "contactNumber": "09191234567",
+  "emailAddress": "pedro@example.com",
+  "address": "Tagum City",
+  "isActive": true
+}
+
+### Update Customer (Admin, Manager)
+PUT {{Farsight.api_HostAddress}}/api/customers/1
+X-Role: Manager
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "customerName": "Juan Dela Cruz Updated",
+  "contactNumber": "09170001122",
+  "emailAddress": "juan.updated@example.com",
+  "address": "Davao City Poblacion",
+  "isActive": true
+}
+
+
+###############################################################################
+# 5. ORDERS CRUD (/api/orders) - Tenant Scoped via X-CompanyId
+###############################################################################
+
+### Get All Orders (Admin, Manager, Staff)
+GET {{Farsight.api_HostAddress}}/api/orders
+X-Role: Manager
+X-CompanyId: 1
+Accept: application/json
+
+### Create Order with Items (Admin, Staff)
+POST {{Farsight.api_HostAddress}}/api/orders
+X-Role: Staff
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "orderCode": "ORD-2026-002",
+  "customerId": 1,
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 2
+    }
+  ]
+}
+
+### Update Order Status (Admin, Manager)
+PUT {{Farsight.api_HostAddress}}/api/orders/1/status
+X-Role: Manager
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "isActive": false
+}
+
+
+###############################################################################
+# 6. CUSTOMER FEEDBACK CRUD (/api/feedback) - Tenant Scoped via X-CompanyId
+###############################################################################
+
+### Get All Feedback (Admin, Manager, Staff)
+GET {{Farsight.api_HostAddress}}/api/feedback
+X-Role: Staff
+X-CompanyId: 1
+Accept: application/json
+
+### Submit Feedback (Admin, Staff)
+POST {{Farsight.api_HostAddress}}/api/feedback
+X-Role: Staff
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "feedbackCode": "FB-2026-001",
+  "customerId": 1,
+  "feedbackType": "Complaint",
+  "subject": "Fries were cold",
+  "comments": "The fries served were cold and not crispy.",
+  "rating": 2
+}
+
+### Update Feedback Resolution / Status (Admin, Manager)
+PUT {{Farsight.api_HostAddress}}/api/feedback/1
+X-Role: Manager
+X-CompanyId: 1
+Content-Type: application/json
+
+{
+  "status": "Resolved",
+  "rating": 4,
+  "comments": "Customer was given a complimentary fresh order of fries. Satisfied."
+}
+
+### Delete Feedback (Admin, Manager)
+DELETE {{Farsight.api_HostAddress}}/api/feedback/99
+X-Role: Admin
+X-CompanyId: 1

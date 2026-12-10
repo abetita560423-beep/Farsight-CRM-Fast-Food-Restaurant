@@ -1,0 +1,35 @@
+using Farsight.api.Attributes;
+using Farsight.api.Common;
+using Farsight.infrastructure.services;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using System.Threading.Tasks;
+
+namespace Farsight.api.Controllers
+{
+    [ApiController]
+    [Route("api/products")]
+    public class GetProductByIdController : ControllerBase
+    {
+        private readonly ITenantDatabaseContextFactory _tenantFactory;
+
+        public GetProductByIdController(ITenantDatabaseContextFactory tenantFactory)
+        {
+            _tenantFactory = tenantFactory;
+        }
+
+        [HttpGet("{id:int}")]
+        [RoleAuthorize("Admin", "Manager", "Staff")]
+        public async Task<IActionResult> GetById(int id)
+        {
+            var (isValid, companyId, error) = Request.TryGetCompanyId();
+            if (!isValid) return StatusCode(StatusCodes.Status403Forbidden, new { message = error });
+
+            await using var tenantDb = await _tenantFactory.CreateAsync(companyId);
+            var product = await tenantDb.Products.FindAsync(id);
+            if (product == null) return NotFound(new { message = $"Product {id} not found." });
+
+            return Ok(product);
+        }
+    }
+}

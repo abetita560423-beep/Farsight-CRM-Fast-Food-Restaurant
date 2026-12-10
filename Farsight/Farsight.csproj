@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FB4AC01A-F1EA-43CC-BD44-9F82441A9EA1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Farsight</RootNamespace>
+    <AssemblyName>Farsight</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Services\BranchesService.cs" />
+    <Compile Include="Services\CustomersService.cs" />
+    <Compile Include="Services\DashboardService.cs" />
+    <Compile Include="Services\EmployeesService.cs" />
+    <Compile Include="Services\FeedbackService.cs" />
+    <Compile Include="Services\LoyaltyService.cs" />
+    <Compile Include="Services\OrdersService.cs" />
+    <Compile Include="Services\ProductsService.cs" />
+    <Compile Include="Services\ReportsService.cs" />
+    <Compile Include="Services\RetentionService.cs" />
+    <Compile Include="Services\TenantsService.cs" />
+    <Compile Include="Services\LoginService.cs" />
+    <Compile Include="Services\PromotionsService.cs" />
+    <Compile Include="Services\UsersService.cs" />
+    <Compile Include="Views\AddCustomerFeedback\AddCustomerFeedbackDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\AddCustomerFeedback\AddCustomerFeedbackDialog.Designer.cs">
+      <DependentUpon>AddCustomerFeedbackDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\BranchPerformance\AdminBranchPerfView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\BranchPerformance\AdminBranchPerfView.Designer.cs">
+      <DependentUpon>AdminBranchPerfView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\CustomerLoyaltyManagement\LoyaltyPointRequestDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\CustomerLoyaltyManagement\LoyaltyPointRequestDialog.Designer.cs">
+      <DependentUpon>LoyaltyPointRequestDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\CustomerLoyaltyManagement\RejectRequestDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\CustomerLoyaltyManagement\RejectRequestDialog.Designer.cs">
+      <DependentUpon>RejectRequestDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\CustomerProfilingRegister\CustomerRegisterDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\CustomerProfilingRegister\CustomerRegisterDialog.Designer.cs">
+      <DependentUpon>CustomerRegisterDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\EditSalesRecord\EditSalesRecordDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\EditSalesRecord\EditSalesRecordDialog.Designer.cs">
+      <DependentUpon>EditSalesRecordDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\GenerateReport\AdminReportsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\GenerateReport\AdminReportsView.Designer.cs">
+      <DependentUpon>AdminReportsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageBranch\AdminBranchesView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\ManageBranch\AdminBranchesView.Designer.cs">
+      <DependentUpon>AdminBranchesView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageBranch\AssignEmployeeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManageBranch\AssignEmployeeDialog.Designer.cs">
+      <DependentUpon>AssignEmployeeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageBranch\BranchEditorDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManageBranch\BranchEditorDialog.Designer.cs">
+      <DependentUpon>BranchEditorDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageCustomerFeedback\ManageCustomerFeedbackView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\ManageCustomerFeedback\ManageCustomerFeedbackView.Designer.cs">
+      <DependentUpon>ManageCustomerFeedbackView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageCustomerRecord\RecordModalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManageCustomerRecord\RecordModalForm.Designer.cs">
+      <DependentUpon>RecordModalForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageProduct\AdminProductsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\ManageProduct\AdminProductsView.Designer.cs">
+      <DependentUpon>AdminProductsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageProduct\ConfirmActionDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManageProduct\ConfirmActionDialog.Designer.cs">
+      <DependentUpon>ConfirmActionDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageProduct\ProductEditorDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManageProduct\ProductEditorDialog.Designer.cs">
+      <DependentUpon>ProductEditorDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageSalesHistory\ManageSalesHistoryView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\ManageSalesHistory\ManageSalesHistoryView.Designer.cs">
+      <DependentUpon>ManageSalesHistoryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ManageSubscriptions\TenantDetailsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ManageSubscriptions\TenantDetailsDialog.Designer.cs">
+      <DependentUpon>TenantDetailsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ProductPerformanceAnalysis\AdminProductPerfView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\ProductPerformanceAnalysis\AdminProductPerfView.Designer.cs">
+      <DependentUpon>AdminProductPerfView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\RecordSales\CreateOrderDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\RecordSales\CreateOrderDialog.Designer.cs">
+      <DependentUpon>CreateOrderDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SalesPerformance\AdminDashboardView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\SalesPerformance\AdminDashboardView.Designer.cs">
+      <DependentUpon>AdminDashboardView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SalesPerformance\ChartDrilldownDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\SalesPerformance\ChartDrilldownDialog.Designer.cs">
+      <DependentUpon>ChartDrilldownDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SalesPerformance\ManagerDashboardView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\SalesPerformance\ManagerDashboardView.Designer.cs">
+      <DependentUpon>ManagerDashboardView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\SalesPerformance\StaffHomeView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\SalesPerformance\StaffHomeView.Designer.cs">
+      <DependentUpon>StaffHomeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\TermsAndCondition\TermsAndConditionView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\TermsAndCondition\TermsAndConditionView.Designer.cs">
+      <DependentUpon>TermsAndConditionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserManagement\AdminEmployeesView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserManagement\AdminEmployeesView.Designer.cs">
+      <DependentUpon>AdminEmployeesView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserManagement\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\UserManagement\LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ViewProductPromotion\AdminPromotionsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\ViewProductPromotion\AdminPromotionsView.Designer.cs">
+      <DependentUpon>AdminPromotionsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ViewProductPromotion\CustomerActionDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ViewProductPromotion\CustomerActionDialog.Designer.cs">
+      <DependentUpon>CustomerActionDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ViewProductPromotion\PromotionEditorDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\ViewProductPromotion\PromotionEditorDialog.Designer.cs">
+      <DependentUpon>PromotionEditorDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\ViewProductPromotion\RetentionPromotionsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\ViewProductPromotion\RetentionPromotionsView.Designer.cs">
+      <DependentUpon>RetentionPromotionsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Theme.cs" />
+    <Compile Include="ThemeColors.cs" />
+    <Compile Include="ApiClient.cs" />
+    <Compile Include="Models.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Views\BranchPerformance\AdminBranchPerfView.resx">
+      <DependentUpon>AdminBranchPerfView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\CustomerLoyaltyManagement\LoyaltyPointRequestDialog.resx">
+      <DependentUpon>LoyaltyPointRequestDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\GenerateReport\AdminReportsView.resx">
+      <DependentUpon>AdminReportsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManageBranch\AdminBranchesView.resx">
+      <DependentUpon>AdminBranchesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManageBranch\AssignEmployeeDialog.resx">
+      <DependentUpon>AssignEmployeeDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManageBranch\BranchEditorDialog.resx">
+      <DependentUpon>BranchEditorDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManageProduct\AdminProductsView.resx">
+      <DependentUpon>AdminProductsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ManageProduct\ProductEditorDialog.resx">
+      <DependentUpon>ProductEditorDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ProductPerformanceAnalysis\AdminProductPerfView.resx">
+      <DependentUpon>AdminProductPerfView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\SalesPerformance\AdminDashboardView.resx">
+      <DependentUpon>AdminDashboardView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\SalesPerformance\ChartDrilldownDialog.resx">
+      <DependentUpon>ChartDrilldownDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\SalesPerformance\ManagerDashboardView.resx">
+      <DependentUpon>ManagerDashboardView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\SalesPerformance\StaffHomeView.resx">
+      <DependentUpon>StaffHomeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserManagement\AdminEmployeesView.resx">
+      <DependentUpon>AdminEmployeesView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ViewProductPromotion\AdminPromotionsView.resx">
+      <DependentUpon>AdminPromotionsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ViewProductPromotion\RetentionPromotionsView.resx">
+      <DependentUpon>RetentionPromotionsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
